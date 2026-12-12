@@ -71,7 +71,8 @@ section + section, .copyright { border-block-start: 1px solid var(--line); }
 dl, .note, .fc-media-logos { margin-top: 24px; }
 dt, .specialist-card, .lane-card, .check-list li { border-top: 1px solid var(--line); padding-top: 20px; }
 dd { font-size: clamp(24px, 2.4vw, 32px); font-variant-numeric: tabular-nums; margin-block: 4px 20px; }
-small { display: inline-block; color: var(--muted); font-size: 14px; }
+dd .ppp, dd small { color: var(--muted); font-size: 14px; }
+dd small { display: block; }
 article p { margin-top: 12px; }
 .fc-credibility { margin-top: 80px; }
 .fc-channel-image { width: 100%; height: auto; aspect-ratio: 716/253; object-fit: contain; display: block; }

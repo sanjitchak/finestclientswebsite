@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-13 · Grow Online Today currency display
+
+- Show all three US dollar PPP amounts first at 24–32px, with the original rupee amounts underneath at 14px. Values and attribution are unchanged.
+- Static HTML and page-specific CSS only. No configuration, security, data, tracking or API changes.
+- Verified the amounts, font sizes, line placement and page width in Chrome at 320, 390, 768 and 1440px. Git diff checks passed. HTML Tidy retained two aria-current warnings. npm run lint and npm test returned ENOENT because the site has no package.json.
+- Revert this commit on main to restore the rupee-first display.
+
 ## 2026-12-13 · Grow Online Today partner page
 
 - Reworked the partner page with a responsive funnel illustration, shorter copy and separate agency and client figures. Design review used [Unslop by Damir Sokolovsky](https://github.com/heydamir/unslop).

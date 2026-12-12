@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-13 · Grow Online Today partner page
+
+- Reworked the partner page with a responsive funnel illustration, shorter copy and separate agency and client figures. Design review used [Unslop by Damir Sokolovsky](https://github.com/heydamir/unslop).
+- Only this page loads the new stylesheet. All 14 link destinations and the structured data are unchanged. No new scripts, data collection, permissions, storage, API or DNS changes.
+- Verified locally in Chrome at 320, 390, 768 and 1440 pixels with no horizontal overflow or broken images. Compared links and JSON-LD against production, checked the partner destination and ran git diff --check. HTML Tidy reported only two aria-current warnings. npm run lint and npm test could not run because this static site has no package.json.
+- To roll back, revert this commit on main and verify the previous HTML and shared stylesheet on GitHub Pages.
+
 ## Homepage legal name
 
 - Added the supplied legal name, SANJIT CHAKRABARTI, directly below the address on the homepage.

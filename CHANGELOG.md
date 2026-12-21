@@ -1,5 +1,12 @@
 # Changelog
 
+## Aquarium shake on the main 404 page
+
+- Added phone shake, tilt, desktop window movement and a Shake aquarium button. Water, spray, digits, bubbles and grass respond together. Reduced motion disables the effect.
+- Where required, the button requests browser motion permission. Sensor readings stay local. No server configuration changes.
+- Checked desktop and mobile button behavior, simulated sensor events, settling, reduced motion and Git whitespace. Physical phone testing remains open. No npm scripts are defined.
+- Revert this commit to restore the original floating scene.
+
 ## Main website 404 page
 
 - Added a black and yellow Lost at Sea page with floating, draggable digits, ripples, reduced-motion support and a homepage link. GitHub Pages serves it for missing URLs.

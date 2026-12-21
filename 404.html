@@ -22,7 +22,11 @@
     a { display: inline-block; background: #d4af37; color: #0a0a0a; border-radius: 8px; padding: 16px 26px;
       text-decoration: none; font-weight: 700; }
     a:hover { background: #ffda62; }
-    a:focus-visible { outline: 3px solid white; outline-offset: 5px; }
+    button { display: block; margin: 6px auto 0; background: none; border: 0; color: #ffda62;
+      font: 600 15px Inter, sans-serif; padding: 12px 18px; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+    @media (prefers-reduced-motion: reduce) { button { display: none; } }
+    button:focus-visible, a:focus-visible { outline: 3px solid white; outline-offset: 5px; }
+    .message { z-index: 1; }
     canvas { position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; touch-action: none; }
     @media (max-height: 650px) {
       .brand { top: 12px; font-size: 15px; }
@@ -38,6 +42,7 @@
       <h1>Lost at <span>sea?</span></h1>
       <p>404 · We couldn’t find this page.</p>
       <a href="https://finestclients.com/">Back to homepage</a>
+      <button type="button">Shake aquarium</button>
     </div>
     <canvas aria-hidden="true"></canvas>
   </main>
@@ -54,6 +59,86 @@
       x: Math.random(), y: Math.random(), radius: Math.random() * 3 + .6
     }));
 
+    const shakeButton = document.querySelector('button');
+    const spray = [];
+    let lastShake = -10;
+    let direction = 1;
+    let tilt = 0;
+    let targetTilt = 0;
+    let previousX = window.screenX;
+    let previousY = window.screenY;
+    let slosh = 0;
+    let energy = 0;
+
+    function shake(push = 1) {
+      const now = performance.now() / 1000;
+      if (reduced.matches || now - lastShake < .35) return;
+      direction = Math.sign(push) || 1;
+      lastShake = now;
+      spray.length = 0;
+      for (let i = 0; i < 160; i++) {
+        spray.push({
+          x: Math.random() * width, speed: .2 + Math.random() * .95,
+          drift: Math.random() - .5, radius: 1 + Math.random() * 3
+        });
+      }
+    }
+
+    function motion(event) {
+      if (reduced.matches) return;
+      const gravity = event.accelerationIncludingGravity;
+      const acceleration = event.acceleration;
+      if (gravity?.x != null) {
+        const angle = (screen.orientation?.angle ?? window.orientation ?? 0) * Math.PI / 180;
+        const horizontal = gravity.x * Math.cos(angle) - gravity.y * Math.sin(angle);
+        targetTilt = Math.max(-1, Math.min(1, horizontal / 6));
+      }
+      if (acceleration?.x != null) {
+        if (Math.hypot(acceleration.x, acceleration.y, acceleration.z) > 11) shake(acceleration.x);
+      } else if (gravity && Math.abs(Math.hypot(gravity.x, gravity.y, gravity.z) - 9.81) > 8) {
+        shake(gravity.x);
+      }
+    }
+
+    let permissionNeeded = typeof window.DeviceMotionEvent?.requestPermission === 'function';
+    if (!permissionNeeded) window.addEventListener('devicemotion', motion);
+    shakeButton.onclick = async () => {
+      shake(-direction);
+      if (!permissionNeeded) return;
+      permissionNeeded = false;
+      try {
+        if (await DeviceMotionEvent.requestPermission() === 'granted') {
+          window.addEventListener('devicemotion', motion);
+          shakeButton.textContent = 'Shake phone or tap here';
+        }
+      } catch {
+        // The button still works in browsers that block sensor access.
+      }
+      shake(-direction);
+    };
+
+    function updateWater(time) {
+      const dx = window.screenX - previousX;
+      const dy = window.screenY - previousY;
+      previousX = window.screenX;
+      previousY = window.screenY;
+      if (Math.hypot(dx, dy) > 12) shake(dx);
+      tilt += (targetTilt - tilt) * .09;
+      const age = time - lastShake;
+      energy = reduced.matches ? 0 : Math.exp(-age * 1.28);
+      slosh = reduced.matches ? 0 : tilt * .17 + direction * energy * .31 * Math.sin(age * 10);
+      if (age > 1.2 || reduced.matches) spray.length = 0;
+      ctx.fillStyle = '#ffdf76cc';
+      for (const drop of spray) {
+        const x = drop.x + age * width * (.16 * direction + drop.drift * .4);
+        const y = height * (.38 - drop.speed * age + age * age);
+        if (y > height * .49) continue;
+        ctx.beginPath();
+        ctx.arc(x, y, drop.radius * Math.max(0, 1 - age / 1.2), 0, 2 * Math.PI);
+        ctx.fill();
+      }
+    }
+
     function resize() {
       width = canvas.clientWidth;
       height = canvas.clientHeight;
@@ -67,6 +152,7 @@
 
     function surface(x, time) {
       let y = height * .38 + 7 * Math.sin(x / 85 + time) + 3 * Math.sin(x / 39 - time * 1.6);
+      y += height * (slosh * Math.cos(Math.PI * x / width) + .075 * energy * Math.sin(15 * x / width - time * 13));
       for (const ripple of ripples) {
         const distance = Math.abs(x - ripple.x) - ripple.age * 200;
         y += 16 * Math.cos(distance / 19) * Math.exp(-Math.abs(distance) / 65 - ripple.age * 1.6);
@@ -91,6 +177,13 @@
       digit.x = width / 2 + (digit.index - 1) * size * .72 + digit.dx;
       digit.y = height * .41 + Math.sin(phase) * 8 + digit.dy;
       digit.angle = (digit.index - 1) * .17 + .09 * Math.cos(phase) + digit.dx * .002;
+      if (active !== digit) {
+        const surge = (time - lastShake) * 9 + digit.index * 1.8;
+        digit.x += size * slosh * .38;
+        digit.y += height * slosh * Math.cos(Math.PI * digit.x / width) * .68
+          + height * .15 * energy * Math.sin(surge);
+        digit.angle += slosh + energy * Math.sin(surge) * 1.15;
+      }
       ctx.save();
       ctx.translate(digit.x, digit.y);
       ctx.rotate(digit.angle);
@@ -112,6 +205,7 @@
       cancelAnimationFrame(frame);
       const time = reduced.matches ? 0 : performance.now() / 1000;
       ctx.clearRect(0, 0, width, height);
+      updateWater(time);
       for (const ripple of ripples) ripple.age = time - ripple.start;
       while (ripples.length && ripples[0].age > 2) ripples.shift();
       wave(time, -6);
@@ -133,7 +227,7 @@
       for (const bubble of bubbles) {
         const y = height * (1 - (bubble.y + time * .025 * bubble.radius) % 1);
         ctx.beginPath();
-        ctx.arc(bubble.x * width + 6 * Math.sin(time + y / 40), y, bubble.radius, 0, 2 * Math.PI);
+        ctx.arc(bubble.x * width + slosh * 100 + 6 * Math.sin(time + y / 40), y, bubble.radius, 0, 2 * Math.PI);
         ctx.strokeStyle = '#ffe39c66';
         ctx.lineWidth = 1;
         ctx.stroke();
@@ -145,7 +239,7 @@
         for (let i = 0; i < 38; i++) {
           const x = i * width * .008;
           const length = height * (.09 + .44 * (1 - i / 38) * Math.abs(Math.sin(i * 34 + side)));
-          const tip = x + 18 * Math.sin(time + i) + 8;
+          const tip = x + side * slosh * 90 + 18 * Math.sin(time + i) + 8;
           ctx.beginPath();
           ctx.moveTo(x, height);
           ctx.bezierCurveTo(x - 30, height - length * .44, tip + 22, height - length * .7, tip, height - length);

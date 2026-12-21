@@ -20,7 +20,41 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/grow-online-today.css">
+  <link rel="stylesheet" href="assets/grow-online-today.css?v=eaddb89b10">
+  <style>
+    /* Keep the player usable even when the browser has an old page stylesheet. */
+    html:has(#story-player[open]) { overflow:hidden }
+    #story-player {
+      width:min(96vw,1200px,calc((96vh - 64px) * 16 / 9));
+      width:min(96vw,1200px,calc((96dvh - 64px) * 16 / 9));
+      max-width:96vw; max-height:98vh; box-sizing:border-box;
+      padding:0; border:0; border-radius:16px; overflow:hidden;
+      background:#111110; color:#fff; box-shadow:0 18px 80px #000a;
+    }
+    #story-player::backdrop { background:rgba(0,0,0,.88) }
+    #story-player .panelhead {
+      display:flex; align-items:center; justify-content:space-between;
+      gap:10px; padding:8px 12px 8px 18px; border:0;
+    }
+    #story-player h3 { margin:0; color:white; font:600 16px/1.25 Inter,Arial,sans-serif }
+    #story-player button {
+      flex:none; width:44px; height:44px; padding:0; border:0; border-radius:50%;
+      background:#ffce43; color:#111110; font:28px/1 Arial,sans-serif; cursor:pointer;
+    }
+    #story-player button:hover { background:#ffe393 }
+    #story-player button:focus-visible { outline:2px solid white; outline-offset:3px }
+    #story-player iframe { display:block; width:100%; aspect-ratio:16/9; border:0; background:black }
+    #story-player.portrait {
+      width:min(96vw,calc((96vh - 64px) * 9 / 16));
+      width:min(96vw,calc((96dvh - 64px) * 9 / 16));
+    }
+    #story-player.portrait iframe { aspect-ratio:9/16 }
+    @media (max-height:540px) {
+      #story-player.portrait { width:min(96vw,76vh) }
+      #story-player.portrait iframe { height:calc(96vh - 70px); height:calc(96dvh - 70px) }
+      #story-player h3 { overflow:hidden; white-space:nowrap; text-overflow:ellipsis }
+    }
+  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -56,7 +90,7 @@
         <p>We manage your Facebook and Instagram ads and fix the leaks between every click and booked call so you can focus on coaching.</p>
         <ul><li>Ad copy, creatives and campaign optimization</li><li>Conversion tracking and performance reports</li><li>Page and funnel optimization with Growth or Complete</li><li>Page development and automated follow-up with Complete</li></ul>
         <div class="actions"><a class="button" href="#plans">Compare plans ↓</a><a class="contact" href="mailto:sanjit@growonlinetoday.com?subject=Meta%20ads%20for%20my%20coaching%20business">Talk to Sanjit ↗</a></div>
-        <small>From <b>$499 PPP/month</b> (≈ ₹10,978). Ad spend and third-party software are separate.</small>
+        <small>From <b>$499 PPP/month</b> (₹11,000). Ad spend and third-party software are separate.</small>
       </div>
       <aside aria-label="Grow Online Today client results">
         <div class="panel">
@@ -107,22 +141,22 @@
       <div class="label">Monthly pricing · Purchasing power parity (PPP)</div><h2>Choose your level of support</h2>
       <p>Start with ads if your funnel already works. Choose Growth to improve it or Complete to build your page and automate follow-up.</p>
       <table aria-label="Monthly plans and included services">
-        <thead><tr><th scope="col">Monthly fee</th><th scope="col">Starter<b>$499</b><span class="ppp">PPP</span><small>≈ ₹10,978</small></th><th scope="col">Growth ⭐<b>$799</b><span class="ppp">PPP</span><small>≈ ₹17,578</small></th><th scope="col">Complete<b>$1,199</b><span class="ppp">PPP</span><small>≈ ₹26,378</small></th></tr></thead>
+        <thead><tr><th scope="col">Monthly fee</th><th scope="col">Starter<b>$499</b><span class="ppp">PPP</span><small>₹11,000</small></th><th scope="col">Growth ⭐<b>$799</b><span class="ppp">PPP</span><small>₹20,000</small></th><th scope="col">Complete<b>$1,199</b><span class="ppp">PPP</span><small>₹30,000</small></th></tr></thead>
         <tbody>
           <tr><th scope="row">Meta ads management</th><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
           <tr><th scope="row">Ad copy and creatives</th><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
           <tr><th scope="row">Campaign optimization</th><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
           <tr><th scope="row">Conversion tracking</th><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
           <tr><th scope="row">Performance reporting</th><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
-          <tr><th scope="row">Landing page optimization</th><td><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
-          <tr><th scope="row">Funnel optimization</th><td><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
-          <tr><th scope="row">Landing page development</th><td><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
-          <tr><th scope="row">Booking automation</th><td><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
-          <tr><th scope="row">Email and SMS automation</th><td><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
+          <tr><th scope="row">Landing page optimization</th><td class="excluded"><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
+          <tr><th scope="row">Funnel optimization</th><td class="excluded"><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
+          <tr><th scope="row">Landing page development</th><td class="excluded"><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td class="excluded"><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
+          <tr><th scope="row">Booking automation</th><td class="excluded"><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td class="excluded"><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
+          <tr><th scope="row">Email and SMS automation</th><td class="excluded"><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td class="excluded"><span aria-hidden="true">—</span><span class="sr">Excluded</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
         </tbody>
         <tfoot><tr><th scope="row">Email Sanjit</th><td><a class="button" href="mailto:sanjit@growonlinetoday.com?subject=Starter%20plan%20for%20Meta%20ads" aria-label="Ask about Starter">Choose ↗</a></td><td><a class="button" href="mailto:sanjit@growonlinetoday.com?subject=Growth%20plan%20for%20Meta%20ads" aria-label="Ask about Growth">Choose ↗</a></td><td><a class="button" href="mailto:sanjit@growonlinetoday.com?subject=Complete%20plan%20for%20Meta%20ads" aria-label="Ask about Complete">Choose ↗</a></td></tr></tfoot>
       </table>
-      <p class="note">Rupee amounts show equivalent purchasing power at ₹22 per PPP dollar. They are estimates, not currency exchange quotes.</p>
+      <p class="note">Prices in rupees are monthly rates for India.</p>
       <p class="note">Advertising spend and third-party software costs are separate.</p>
     </div></section>
     <section class="container" id="results">

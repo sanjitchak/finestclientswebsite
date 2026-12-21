@@ -1,5 +1,12 @@
 # Changelog
 
+## Larger testimonial player, page contrast and India pricing
+
+- Size portrait and landscape videos to the available screen with a dark backdrop, white title and yellow close control. Keep essential player styles in the page and version the stylesheet URL to avoid stale styling. Updated text, controls, keyboard focus and pricing colors across the partner page.
+- Show ₹11,000, ₹20,000 and ₹30,000 per month for India. Retain the larger $499, $799 and $1,199 PPP figures. Remove plan conversion estimates and update the starting fee. No billing, tracking, API, data collection or credential changes.
+- Local Chrome verified all six videos and dismissal on desktop and mobile, prices, portrait and landscape layouts, and the player with the external stylesheet blocked. Axe reported no color contrast failures at 1440, 390, 320 and 844 pixels. Markup, link checks and git diff --check passed. npm run lint and npm test returned ENOENT because the static website has no package.json.
+- Revert this commit on main to restore the previous styling and estimated rupee amounts.
+
 ## Play partner testimonials on the page
 
 - All six testimonial cards open a responsive dialog with inline playback. Three portrait videos use a taller player. Closing via button, backdrop or Escape removes the player and returns focus. Direct video links remain as a fallback without JavaScript.

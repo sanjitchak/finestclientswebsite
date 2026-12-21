@@ -1,5 +1,13 @@
 # Changelog
 
+## Meta ads management for coaches
+
+- Redesigned grow-online-today.html in Finest Clients colors with agency partner Grow Online Today, As Seen On logos, service details, client stories, FAQs and a responsive plan comparison.
+- Starter ($499), Growth ($799) and Complete ($1,199) are monthly USD fees. Advertising and third-party software are separate. Plan buttons open email inquiries to Sanjit at the partner agency. No checkout or server configuration is required.
+- No form submissions, tracking changes, credentials, API or database changes. YouTube serves testimonial thumbnails and opens in a separate tab for playback. Google Fonts serves the page fonts.
+- Checked HTML nesting, JSON-LD, links, partner video IDs and prices. Chrome at 1440, 390 and 320 pixels verified the ten service rows, pricing navigation, email links, image loading, FAQ and horizontal fit. Git whitespace checks passed. Both npm run lint and npm test returned ENOENT because this static site has no package.json.
+- To roll back, revert this change on main and let GitHub Pages republish.
+
 ## Aquarium shake on the main 404 page
 
 - Added phone shake, tilt, desktop window movement and a Shake aquarium button. Water, spray, digits, bubbles and grass respond together. Reduced motion disables the effect.

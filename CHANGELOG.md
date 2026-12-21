@@ -1,5 +1,12 @@
 # Changelog
 
+## Main website 404 page
+
+- Added a black and yellow Lost at Sea page with floating, draggable digits, ripples, reduced-motion support and a homepage link. GitHub Pages serves it for missing URLs.
+- Pointer movement stays in the browser. The page uses the existing logo and Google Fonts. No API, DNS or storage changes.
+- Checked desktop and mobile layouts, script syntax and Git whitespace. This static site has no npm scripts.
+- Revert this commit on main to restore the default GitHub Pages error page.
+
 ## 2026-12-13 · Grow Online Today currency display
 
 - Show all three US dollar PPP amounts first at 24–32px, with the original rupee amounts underneath at 14px. Values and attribution are unchanged.

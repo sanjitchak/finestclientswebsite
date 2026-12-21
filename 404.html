@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>404 · Page not found | Finest Clients</title>
+  <link rel="icon" href="/finestclientslogo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter:wght@400;700&display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #0a0a0a; color: white; font-family: Inter, Arial, sans-serif; }
+    main { position: relative; height: 100svh; min-height: 540px; overflow: hidden; text-align: center;
+      background: radial-gradient(ellipse at 50% 75%, #302810, transparent 63%); }
+    .brand { position: absolute; top: 4%; left: 5%; display: flex; align-items: center; gap: 12px;
+      font: 700 18px Oswald, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+    .brand img { background: white; padding: 5px; border-radius: 11px; width: 42px; height: 42px; }
+    .brand span, h1 span { color: #d4af37; }
+    .message { position: absolute; top: 31%; transform: translateY(-50%); width: 100%; padding: 0 18px; }
+    h1 { margin: 0; text-transform: uppercase; font: 700 clamp(44px,min(9vw,10vh),104px)/1.12 Oswald, Impact, sans-serif; letter-spacing: -.035em; }
+    p { margin: 16px auto 24px; font-size: clamp(16px,1.35vw,20px); color: #dedbd2; line-height: 1.45; }
+    a { display: inline-block; background: #d4af37; color: #0a0a0a; border-radius: 8px; padding: 16px 26px;
+      text-decoration: none; font-weight: 700; }
+    a:hover { background: #ffda62; }
+    a:focus-visible { outline: 3px solid white; outline-offset: 5px; }
+    canvas { position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; touch-action: none; }
+    @media (max-height: 650px) {
+      .brand { top: 12px; font-size: 15px; }
+      .brand img { width: 32px; height: 32px; }
+      p { margin: 10px auto 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand"><img src="/finestclientslogo.png" alt=""><div>Finest <span>Clients</span></div></div>
+    <div class="message">
+      <h1>Lost at <span>sea?</span></h1>
+      <p>404 · We couldn’t find this page.</p>
+      <a href="https://finestclients.com/">Back to homepage</a>
+    </div>
+    <canvas aria-hidden="true"></canvas>
+  </main>
+  <script>
+    const canvas = document.querySelector('canvas');
+    const ctx = canvas.getContext('2d');
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const digits = Array.from('404', (text, index) => ({
+      text, index, x: 0, y: 0, angle: 0, dx: 0, dy: 0
+    }));
+    let width, height, size, active, frame, lastX, lastY;
+    const ripples = [];
+    const bubbles = Array.from({length: 85}, () => ({
+      x: Math.random(), y: Math.random(), radius: Math.random() * 3 + .6
+    }));
+
+    function resize() {
+      width = canvas.clientWidth;
+      height = canvas.clientHeight;
+      const ratio = Math.min(devicePixelRatio, 2);
+      canvas.width = width * ratio;
+      canvas.height = height * ratio;
+      ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+      size = Math.min(width * .39, height * .69, 330);
+      draw();
+    }
+
+    function surface(x, time) {
+      let y = height * .38 + 7 * Math.sin(x / 85 + time) + 3 * Math.sin(x / 39 - time * 1.6);
+      for (const ripple of ripples) {
+        const distance = Math.abs(x - ripple.x) - ripple.age * 200;
+        y += 16 * Math.cos(distance / 19) * Math.exp(-Math.abs(distance) / 65 - ripple.age * 1.6);
+      }
+      return y;
+    }
+
+    function wave(time, offset) {
+      ctx.beginPath();
+      for (let x = -4; x <= width + 8; x += 4) ctx.lineTo(x, surface(x, time) + offset);
+      ctx.lineTo(width, height + 10);
+      ctx.lineTo(0, height + 10);
+      ctx.closePath();
+    }
+
+    function drawDigit(digit, time) {
+      const phase = time * 1.4 + digit.index * 2;
+      if (active !== digit) {
+        digit.dx *= .94;
+        digit.dy *= .94;
+      }
+      digit.x = width / 2 + (digit.index - 1) * size * .72 + digit.dx;
+      digit.y = height * .41 + Math.sin(phase) * 8 + digit.dy;
+      digit.angle = (digit.index - 1) * .17 + .09 * Math.cos(phase) + digit.dx * .002;
+      ctx.save();
+      ctx.translate(digit.x, digit.y);
+      ctx.rotate(digit.angle);
+      ctx.font = '900 ' + size + 'px Arial, sans-serif';
+      ctx.textAlign = 'center';
+      const baseline = ctx.measureText(digit.text).actualBoundingBoxAscent / 2;
+      ctx.fillStyle = '#966511';
+      for (let depth = 8; depth > 0; depth--) ctx.fillText(digit.text, depth * .5, baseline + depth);
+      const face = ctx.createLinearGradient(0, -baseline, 0, baseline);
+      face.addColorStop(0, '#fff1a6');
+      face.addColorStop(.45, '#ffda55');
+      face.addColorStop(1, '#d4af37');
+      ctx.fillStyle = face;
+      ctx.fillText(digit.text, 0, baseline);
+      ctx.restore();
+    }
+
+    function draw() {
+      cancelAnimationFrame(frame);
+      const time = reduced.matches ? 0 : performance.now() / 1000;
+      ctx.clearRect(0, 0, width, height);
+      for (const ripple of ripples) ripple.age = time - ripple.start;
+      while (ripples.length && ripples[0].age > 2) ripples.shift();
+      wave(time, -6);
+      ctx.fillStyle = '#a17b27';
+      ctx.fill();
+      for (const digit of digits) drawDigit(digit, time);
+      wave(time, 0);
+      const sea = ctx.createLinearGradient(0, height * .35, 0, height);
+      sea.addColorStop(0, 'rgba(246,195,46,.52)');
+      sea.addColorStop(.28, 'rgba(126,86,10,.55)');
+      sea.addColorStop(1, '#090804');
+      ctx.fillStyle = sea;
+      ctx.fill();
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = '#ffe68b';
+      ctx.stroke();
+      ctx.save();
+      ctx.clip();
+      for (const bubble of bubbles) {
+        const y = height * (1 - (bubble.y + time * .025 * bubble.radius) % 1);
+        ctx.beginPath();
+        ctx.arc(bubble.x * width + 6 * Math.sin(time + y / 40), y, bubble.radius, 0, 2 * Math.PI);
+        ctx.strokeStyle = '#ffe39c66';
+        ctx.lineWidth = 1;
+        ctx.stroke();
+      }
+      // Layer swaying sea grass along both edges of the seabed.
+      for (const side of [-1, 1]) {
+        ctx.save();
+        if (side === -1) { ctx.translate(width, 0); ctx.scale(-1, 1); }
+        for (let i = 0; i < 38; i++) {
+          const x = i * width * .008;
+          const length = height * (.09 + .44 * (1 - i / 38) * Math.abs(Math.sin(i * 34 + side)));
+          const tip = x + 18 * Math.sin(time + i) + 8;
+          ctx.beginPath();
+          ctx.moveTo(x, height);
+          ctx.bezierCurveTo(x - 30, height - length * .44, tip + 22, height - length * .7, tip, height - length);
+          ctx.bezierCurveTo(tip + 40, height - length * .69, x - 10, height - length * .44, x + 15, height);
+          ctx.fillStyle = ['#372909', '#151203', '#674b10', '#0d0c06'][i % 4];
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+      ctx.restore();
+      if (!reduced.matches) frame = requestAnimationFrame(draw);
+    }
+
+    function hit(x, y) {
+      return digits.find(d => Math.abs(d.x - x) < size * .32 && Math.abs(d.y - y) < size * .36);
+    }
+    canvas.onpointerdown = event => {
+      if (reduced.matches || !event.isPrimary) return;
+      active = hit(event.offsetX, event.offsetY);
+      lastX = event.clientX;
+      lastY = event.clientY;
+      canvas.setPointerCapture(event.pointerId);
+      ripples.push({x: event.offsetX, start: performance.now() / 1000});
+    };
+    canvas.onpointermove = event => {
+      if (reduced.matches || !event.isPrimary) return;
+      canvas.style.cursor = active ? 'grabbing' : hit(event.offsetX, event.offsetY) ? 'grab' : 'default';
+      if (active) {
+        active.dx += event.clientX - lastX;
+        active.dy += event.clientY - lastY;
+        lastX = event.clientX;
+        lastY = event.clientY;
+      }
+      const now = performance.now() / 1000;
+      if (now - (ripples.at(-1)?.start ?? -1) > .09) ripples.push({x: event.offsetX, start: now});
+    };
+    canvas.onlostpointercapture = () => { active = null; };
+    reduced.addEventListener('change', resize);
+    window.addEventListener('resize', resize);
+    resize();
+  </script>
+</body>
+</html>

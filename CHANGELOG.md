@@ -1,5 +1,12 @@
 # Changelog
 
+## Play partner testimonials on the page
+
+- All six testimonial cards open a responsive dialog with inline playback. Three portrait videos use a taller player. Closing via button, backdrop or Escape removes the player and returns focus. Direct video links remain as a fallback without JavaScript.
+- The YouTube privacy-enhanced iframe loads only after activation. Playback contacts YouTube and shares the page origin. Existing thumbnail requests remain unchanged. No API, form, credentials or tracking configuration changes.
+- Chrome at 1440 and 390 pixels confirmed playback progressed in each video, all three close methods removed the iframe, focus returned, and the URL stayed unchanged. HTML, links, pricing and git diff --check passed. npm run lint and npm test returned ENOENT because this static repository has no package.json.
+- Revert this commit to restore the previous external video links.
+
 ## PPP pricing display
 
 - Show the three monthly prices prominently in PPP dollars and smaller rupee equivalents (₹10,978, ₹17,578 and ₹26,378) using the previous partner page’s implied ₹22 per PPP dollar. Apply the same convention to client spending and lead cost. These are illustrative equivalents, with no payment or data processing changes.

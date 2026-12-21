@@ -127,3 +127,14 @@ footer { padding:42px 0; font-size:14px }
   thead .ppp { font-size:9px }
   tfoot .button { padding:12px 3px; font-size:11px; width:95% }
 }
+html:has(#story-player[open]) { overflow:hidden }
+#story-player { width:min(94vw,960px,142dvh); padding:0; border:0; border-radius:16px; background:var(--ink); color:var(--paper) }
+#story-player::backdrop { background:rgb(0 0 0 / 85%) }
+#story-player .panelhead { padding:8px 12px 8px 20px; border:0 }
+#story-player h3 { font-size:16px }
+#story-player button { flex:none; width:44px; height:44px; border:0; border-radius:50%; background:var(--gold); color:var(--ink); font-size:28px; cursor:pointer }
+#story-player iframe { display:block; width:100%; aspect-ratio:16/9; border:0; background:black }
+@media (min-height:550px) {
+  #story-player.portrait { width:min(94vw,46dvh) }
+  #story-player.portrait iframe { aspect-ratio:9/16 }
+}

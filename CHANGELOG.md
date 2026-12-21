@@ -1,5 +1,11 @@
 # Changelog
 
+## PPP pricing display
+
+- Show the three monthly prices prominently in PPP dollars and smaller rupee equivalents (₹10,978, ₹17,578 and ₹26,378) using the previous partner page’s implied ₹22 per PPP dollar. Apply the same convention to client spending and lead cost. These are illustrative equivalents, with no payment or data processing changes.
+- Verified the HTML, pricing table, images, FAQ and plan links in Chrome at 1440, 390 and 320 pixels. Git whitespace checks passed. Both npm commands still return ENOENT because this repository has no package.json.
+- Revert this commit to restore the USD-only plan display.
+
 ## Meta ads management for coaches
 
 - Redesigned grow-online-today.html in Finest Clients colors with agency partner Grow Online Today, As Seen On logos, service details, client stories, FAQs and a responsive plan comparison.

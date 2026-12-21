@@ -66,7 +66,10 @@ th:first-child { text-align:left; width:37%; padding-left:22px; font-weight:500 
 tr>:nth-child(3) { background:#fff4cf }
 thead th { background:var(--ink); color:white; padding-block:22px }
 thead th:nth-child(3) { background:var(--gold); color:var(--ink) }
-thead b { display:block; font-size:30px }
+thead b { display:block; font-size:clamp(26px,3vw,42px); line-height:1.25; margin:7px 0 0; vertical-align:baseline }
+.ppp { font:700 11px Inter,sans-serif; letter-spacing:.05em }
+thead small,.metrics small { color:inherit; font-size:14px; margin:3px 0; font-weight:500 }
+thead .ppp { display:block }
 tbody td { font-weight:bold; color:#197044 }
 tfoot .button { font-size:14px }
 .note { text-align:center; font-size:15px }
@@ -119,6 +122,8 @@ footer { padding:42px 0; font-size:14px }
   #plans h2,#plans .label,#plans p { margin-inline:3% }
   th,td,th:first-child { font-size:clamp(11px,3.2vw,14px); padding:12px 1px; line-height:1.4 }
   th:first-child { width:35%; padding-left:6px }
-  thead b { font-size:16px; margin-top:5px }
+  thead b { font-size:clamp(17px,5.3vw,30px); margin-top:7px }
+  thead small { font-size:clamp(10px,2.9vw,13px) }
+  thead .ppp { font-size:9px }
   tfoot .button { padding:12px 3px; font-size:11px; width:95% }
 }

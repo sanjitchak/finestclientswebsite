@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/grow-online-today.css?v=eaddb89b10">
+  <link rel="stylesheet" href="assets/grow-online-today.css?v=1098e9bfe4">
   <style>
     /* Keep the player usable even when the browser has an old page stylesheet. */
     html:has(#story-player[open]) { overflow:hidden }
@@ -79,15 +79,17 @@
   <a class="skip" href="#main">Skip to main content</a>
   <header><div class="container bar">
     <a class="brand" href="./"><img src="finestclientslogo.png" alt="" width="38" height="38">Finest <span>Clients</span></a>
-    <nav aria-label="On this page"><a href="#included">Services</a><a href="#results">Client stories</a><a href="#plans">Pricing</a><a href="#faq">FAQ</a></nav>
+    <button class="menu" aria-controls="sections" aria-expanded="false" aria-label="Navigation menu">☰</button>
+    <nav id="sections" aria-label="On this page"><a href="#included">Services</a><a href="#process">Process</a><a href="#examples">Examples</a><a href="#plans">Pricing</a><a href="#results">Client stories</a><a href="#faq">FAQ</a></nav>
     <a class="button" href="#plans">See plans ↓</a>
   </div></header>
   <main id="main">
     <section class="hero"><div class="container split">
       <div>
         <div class="label">Agency partner &nbsp; / &nbsp; <a href="https://www.growonlinetoday.com/">Grow Online Today ↗</a></div>
-        <h1>Done-for-You Meta Ads Management <em>for Coaches</em></h1>
+        <h1><span style="white-space:nowrap">Done-for-You</span> Meta Ads Management <em>for Coaches</em></h1>
         <p>We manage your Facebook and Instagram ads and fix the leaks between every click and booked call so you can focus on coaching.</p>
+        <a class="proof" href="#results">▶ &nbsp; 6 client interviews &nbsp; · &nbsp; Read client reviews ↓</a>
         <ul><li>Ad copy, creatives and campaign optimization</li><li>Conversion tracking and performance reports</li><li>Page and funnel optimization with Growth or Complete</li><li>Page development and automated follow-up with Complete</li></ul>
         <div class="actions"><a class="button" href="#plans">Compare plans ↓</a><a class="contact" href="mailto:sanjit@growonlinetoday.com?subject=Meta%20ads%20for%20my%20coaching%20business">Talk to Sanjit ↗</a></div>
         <small>From <b>$499 PPP/month</b> (₹11,000). Ad spend and third-party software are separate.</small>
@@ -107,40 +109,94 @@
       <h2>As Seen On</h2>
       <img src="asset/fox-removebg-preview.png" alt="FOX"><img src="asset/nbc-removebg-preview.png" alt="NBC"><img src="asset/abc-removebg-preview.png" alt="ABC"><img src="asset/cbs-removebg-preview.png" alt="CBS"><img src="asset/digitaljournal.webp" alt="Digital Journal">
     </div></div>
-    <section class="container split">
-      <div><div class="label">Sound familiar?</div><h2>Your ads get clicks.<br><em>Where are the calls?</em></h2>
-      <p>Imagine a coach filling a webinar for ₹20 a lead. If hardly anyone attends or books a call, buying more leads just makes the same problem more expensive.</p></div>
-      <div class="lines">
-        <article><h3>Clicks without sign-ups</h3>Your ad promises a specific outcome, but the page opens with a long introduction.</article>
-        <article><h3>Leads without bookings</h3>People fill out a form and then have to hunt for your calendar.</article>
-        <article><h3>Bookings without attendance</h3>A prospect books next week’s session and never gets a reminder.</article>
+    <section class="numbers container" aria-label="Grow Online Today in numbers">
+      <div><b>₹1 crore+</b>Ad spend managed last year</div>
+      <div><b>2% → 8%</b>Somali’s webinar conversion</div>
+      <div><b>4–5 clients</b>At a time with Sanjit</div>
+      <div><b>$499 PPP</b>Flat monthly fee from ₹11,000</div>
+    </section>
+    <section class="container split pain">
+      <div><div class="label">Why coaches lose leads</div><h2>Your ads get clicks.<br><em>Where are the calls?</em></h2>
+        <p>Imagine spending ₹2,000 on 100 webinar registrations. That’s ₹20 a lead. If only two people book a call, each booking costs ₹1,000.</p>
+        <p>Before you buy more traffic, find out where people leave. Does the page deliver what the ad promised? Can someone book on a phone? Do they get a reminder?</p>
+      </div>
+      <div class="signals"><h3>Sound familiar?</h3>
+        <ul><li>People click the ad and leave before the page loads.</li><li>You fill a webinar, but few people turn up.</li><li>Prospects start your application and abandon it halfway.</li><li>The same ad costs more every time you run it.</li><li>Meta reports more leads than you can find in your CRM.</li><li>You spend evenings chasing confirmations and missed calls.</li></ul>
+      </div>
+    </section>
+    <section class="light">
+      <div class="container narrow">
+        <div class="intro"><div class="label">Before you hire an ad manager</div><h2>Three warning signs to watch for</h2></div>
+        <div class="flags">
+          <article><h3>The report ends at cost per lead</h3>Ask how many people booked, attended and bought. A low lead cost can hide an expensive sale.</article>
+          <article><h3>Every problem gets a bigger budget</h3>If clicks are cheap but nobody registers, test the page on a phone before paying for more clicks.</article>
+          <article><h3>The management fee rises with ad spend</h3>Ask what doubling your budget does to your invoice. A percentage fee increases even when bookings stay flat.</article>
+          <p>Grow Online Today charges a flat monthly fee, checks conversion tracking on every plan and improves your page and funnel on Growth and Complete.</p>
+        </div>
       </div>
     </section>
     <section class="light" id="included"><div class="container">
-      <div class="label">What’s included</div><h2>What we manage for you</h2>
-      <div class="grid">
-        <article><b>01</b><h3>Campaign management</h3>We set up and run your Facebook and Instagram campaigns around your coaching offer and the people you want to reach.</article>
-        <article><b>02</b><h3>Copy and creative</h3>We turn the questions people ask on sales calls into ad angles, headlines and visuals.</article>
-        <article><b>03</b><h3>Campaign optimization</h3>We compare audiences and ads, then adjust spend based on which ones bring in the right leads.</article>
-        <article><b>04</b><h3>Tracking and reporting</h3>We check conversion events and report what you spent, what people did next and what we’ll change.</article>
-        <article><b>05</b><h3>Landing pages and funnels</h3>With Growth and Complete, we improve the journey from your ad through the page and into your booking flow.</article>
-        <article><b>06</b><h3>Development and automation</h3>With Complete, we also build your landing page and connect booking, email and SMS follow-up.</article>
+      <div class="intro"><div class="label">What’s included</div><h2>From the first ad to the booked call</h2>
+        <p>Every plan covers your ads, testing, tracking and reporting. Choose Growth or Complete for the work after the click.</p></div>
+      <div class="grid services">
+        <article><div class="mock platforms" aria-hidden="true"><div>Facebook<span>Active</span></div><div>Instagram<span>Active</span></div></div><h3>Facebook and Instagram</h3>Sanjit reviews your offer and funnel. His team sets up audiences, placements and budgets for both platforms.</article>
+        <article><div class="mock angles" aria-hidden="true"><div>Hook A<span>Problem</span></div><div>Hook B<span>Proof</span></div><div>Hook C<span>Offer</span></div></div><h3>Ad copy and creative</h3>We write headlines and design ads around the questions prospects ask before they commit to coaching.</article>
+        <article><div class="mock bars" aria-hidden="true"><div>Ad A<span>Keep</span></div><div>Ad B<span>Pause</span></div><div>Ad C<span>Test</span></div></div><h3>Campaign optimization</h3>We test different angles, pause weak ads and move budget toward those bringing in qualified prospects.</article>
+        <article><div class="mock" aria-hidden="true"><div>Registration<span>✓</span></div><div>Booked call<span>✓</span></div><div>Purchase<span>✓</span></div></div><h3>Conversion tracking</h3>We check Meta Pixel and Conversions API events against the actions you care about, from webinar registration to a sale.</article>
+        <article><div class="mock report" aria-hidden="true"><svg viewBox="0 0 280 68" preserveAspectRatio="none"><path fill="#ffda6999" d="M0 58L44 47L81 51L128 21L167 31L204 15L238 23L280 5V68H0Z"></path><path fill="none" stroke="#805800" stroke-width="3" d="M0 58L44 47L81 51L128 21L167 31L204 15L238 23L280 5"></path></svg><div>Spend<span>Budget used</span></div><div>Bookings<span>Cost per call</span></div><div>Sales<span>Revenue</span></div></div><h3>Performance reports</h3>See how much you spent, which ads led to bookings or purchases and what we recommend changing next.</article>
+        <article><div class="mock" aria-hidden="true"><div>Landing page<span>Growth +</span></div><div>Booking flow<span>Complete</span></div><div>Email + SMS<span>Complete</span></div></div><h3>Pages and follow-up</h3>Growth and Complete include page and funnel optimization. Complete adds page development and automated booking, email and SMS.</article>
       </div>
     </div></section>
-    <section class="container">
-      <div class="label">How it works</div><h2>From first conversation to <em>live ads</em></h2>
-      <div class="steps">
-        <article><h3>01 · Review</h3>Share your offer, your ideal client and how people book with you today.</article>
-        <article><h3>02 · Prepare</h3>We map the conversions to track, write the ads and prepare the creative.</article>
-        <article><h3>03 · Launch</h3>We check the links and tracking, then launch your Facebook and Instagram campaigns.</article>
-        <article><h3>04 · Improve</h3>We review performance and refine campaigns, plus the page and funnel on Growth and Complete.</article>
+    <section class="container narrow" id="process">
+      <div class="intro"><div class="label">How it works</div><h2>What happens after <em>you start</em></h2>
+      <p>Each decision depends on what your campaigns show. Here’s what we look for at each stage.</p></div>
+      <ol class="timeline">
+        <li><div><h3>Review your starting point</h3>Share your offer, funnel link and recent campaign numbers. Sanjit checks the booking path on mobile and reviews which events Meta records.</div><div class="mock" aria-hidden="true"><div>Ad account<span>Review</span></div><div>Mobile booking<span>Test</span></div><div>Tracking<span>Verify</span></div></div></li>
+        <li><div><h3>Launch and compare</h3>We put different messages in front of potential clients. A winning ad needs to bring in the right people, even if another ad gets cheaper clicks.</div><div class="mock" aria-hidden="true"><div>Problem<span>Compare clicks</span></div><div>Proof<span>Check leads</span></div><div>Offer<span>Review calls</span></div></div></li>
+        <li><div><h3>Find the biggest drop</h3>We compare registrations, attendance and calls. On Growth and Complete, we work on the step losing the most prospects, such as a long booking form.</div><div class="mock" aria-hidden="true"><div>Click<span>Page visit</span></div><div>Registration<span>Attendance</span></div><div>Call<span>Sale</span></div></div></li>
+        <li><div><h3>Expand carefully</h3>When the cost per qualified call holds steady, we test new audiences and creative angles. We check results again as spend increases.</div><div class="mock" aria-hidden="true"><div>Budget<span>Review</span></div><div>Audience<span>Expand</span></div><div>New angles<span>Retest</span></div></div></li>
+      </ol>
+    </section>
+    <section class="light" id="comparison"><div class="container narrow">
+      <div class="intro"><div class="label">Who does what?</div><h2>Managing ads yourself vs. hiring our partner</h2></div>
+      <table aria-label="Campaign responsibilities" class="versus">
+        <thead><tr><th scope="col">Task</th><th scope="col">On your own</th><th scope="col">Grow Online Today</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Your time</th><td>Check ads between coaching sessions</td><td>Review results and tell us which leads became clients</td></tr>
+          <tr><th scope="row">Creative</th><td>Write and design each variation</td><td>We develop and test new messages</td></tr>
+          <tr><th scope="row">Targeting</th><td>Choose audiences and placements</td><td>We manage both across Facebook and Instagram</td></tr>
+          <tr><th scope="row">Tracking</th><td>Check events against your bookings</td><td>We check Pixel and Conversions API events</td></tr>
+          <tr><th scope="row">Optimization</th><td>Decide which ads to pause</td><td>We adjust campaigns based on conversions</td></tr>
+          <tr><th scope="row">Landing page</th><td>Find and fix drop-offs yourself</td><td>Optimization on Growth and Complete</td></tr>
+          <tr><th scope="row">Follow-up</th><td>Arrange reminders and confirmations</td><td>Booking, email and SMS automation on Complete</td></tr>
+          <tr><th scope="row">Cost</th><td>Your time, ad spend and tools</td><td>Flat management fee plus ad spend and tools</td></tr>
+        </tbody>
+      </table>
+    </div></section>
+    <section class="container" id="examples">
+      <div class="intro"><div class="label">Creative examples</div><h2>One coaching offer, <em>three ways in</em></h2>
+        <p>Sample concepts for a career coach’s interview workshop. These illustrate the copy and format. Confirm production needs with Sanjit before choosing a plan.</p></div>
+      <div class="grid concepts">
+        <article><div class="poster"><span>01 / Static ad</span><b>Great résumé.<br>Still no offer?</b><span>Join the interview workshop →</span></div><h3>Start with a familiar problem</h3>“If you keep reaching the final round, it’s time to practice the answers that come after your introduction.”</article>
+        <article><div class="poster"><span>02 / Short video</span><b>“Tell me about yourself.”</b><span>▶ &nbsp; Opening scene · 0–3 sec</span></div><h3>Demonstrate the lesson</h3>Open on an interview question. Show a rambling answer, then have the coach cut it to three clear sentences.</article>
+        <article><div class="poster"><span>03 / Creator-style ad</span><b>My pre-interview checklist</b><span>Phone camera · Direct to viewer</span></div><h3>Let the coach speak</h3>“Before your next interview, write down one problem you solved, what you did and what changed. Let’s practice it together.”</article>
       </div>
-      <div class="compare"><div><h3>Running ads yourself</h3>You write the next ad, check campaign costs and troubleshoot tracking between coaching calls.</div><div><h3>With Grow Online Today</h3>Sanjit’s team manages the campaigns and reporting. You tell us which leads became clients so we can refine the ads.</div></div>
     </section>
     <section class="light" id="plans"><div class="container">
       <div class="label">Monthly pricing · Purchasing power parity (PPP)</div><h2>Choose your level of support</h2>
       <p>Start with ads if your funnel already works. Choose Growth to improve it or Complete to build your page and automate follow-up.</p>
-      <table aria-label="Monthly plans and included services">
+      <div class="picker" hidden>
+        <div role="group" aria-label="Preview a plan">
+          <button aria-pressed="false">Starter<span>My page already converts.</span></button>
+          <button aria-pressed="true">Growth ★<span>I need more calls from existing traffic.</span></button>
+          <button aria-pressed="false">Complete<span>I need a new page and follow-up system.</span></button>
+        </div>
+        <div class="estimate" aria-live="polite">
+          <div class="label">Your monthly plan</div><h3></h3><ul></ul>
+          <a class="button" href="#plans">Choose a plan</a>
+        </div>
+      </div>
+      <table id="fees" aria-label="Monthly plans and included services">
         <thead><tr><th scope="col">Monthly fee</th><th scope="col">Starter<b>$499</b><span class="ppp">PPP</span><small>₹11,000</small></th><th scope="col">Growth ⭐<b>$799</b><span class="ppp">PPP</span><small>₹20,000</small></th><th scope="col">Complete<b>$1,199</b><span class="ppp">PPP</span><small>₹30,000</small></th></tr></thead>
         <tbody>
           <tr><th scope="row">Meta ads management</th><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
@@ -168,6 +224,15 @@
         <a data-portrait aria-haspopup="dialog" href="https://www.youtube.com/watch?v=G__IrUw-Slg" target="_blank" rel="noopener noreferrer"><div class="video"><img loading="lazy" src="https://i.ytimg.com/vi/G__IrUw-Slg/hqdefault.jpg" alt=""><span>▶ Play video</span></div><h3>Imran · 1K Founders</h3>Email revenue and automation</a>
         <a aria-haspopup="dialog" href="https://www.youtube.com/watch?v=AGBPQRackZ0" target="_blank" rel="noopener noreferrer"><div class="video"><img loading="lazy" src="https://i.ytimg.com/vi/AGBPQRackZ0/hqdefault.jpg" alt=""><span>▶ Play video</span></div><h3>Deepak Kanakaraju · PixelTrack</h3>Coaching funnels and turnaround time</a>
         <a aria-haspopup="dialog" href="https://www.youtube.com/watch?v=0t4TElLmKo4" target="_blank" rel="noopener noreferrer"><div class="video"><img loading="lazy" src="https://i.ytimg.com/vi/0t4TElLmKo4/hqdefault.jpg" alt=""><span>▶ Play video</span></div><h3>Manissh Ahuuja</h3>Landing pages and WhatsApp automation</a>
+      </div>
+      <h3 class="review-title">Written client feedback</h3>
+      <div class="grid reviews">
+        <blockquote>“Never had Rs.18 cost per lead lol”<cite>Jayant · Webinar leads · WhatsApp</cite></blockquote>
+        <blockquote>“Sanjit is an Amazing designer who understands ins and outs of developing a good funnel.”<cite>Vijay Sujanani · Google review</cite></blockquote>
+        <blockquote>“Sanjit is awesome to work with. He is professional and dependable.”<cite>Gaurav Gurbaxani · Google review</cite></blockquote>
+        <blockquote>“His ability to deliver efficient and user-friendly solutions is truly commendable. Thank you, Sanjit, for making everything so seamless and stress-free!”<cite>Dr. Racchna · Automation · WhatsApp</cite></blockquote>
+        <blockquote>“I strongly recommend Sanjit to every Entrepreneur &amp; Businesses who are looking to get on their online journey...”<cite>Harry Ranveer · Google review</cite></blockquote>
+        <blockquote>“Really appreciate your services for this entire set-up”<cite>Sidharth Shah · WhatsApp</cite></blockquote>
       </div>
       <small>These are individual client experiences. Results depend on your offer, budget, audience and sales process.</small>
     </section>
@@ -206,17 +271,28 @@
     <section class="light" id="faq"><div class="container split">
       <div><div class="label">FAQ</div><h2>Before you get started</h2></div>
       <div>
+        <details><summary>Are Facebook and Instagram both covered?</summary>Yes. Every plan covers campaigns on both platforms through your Meta ad account.</details>
         <details><summary>Who will run my campaigns?</summary>Grow Online Today is Finest Clients’ agency partner for this service. Sanjit reviews your funnel and is your contact for plan questions.</details>
+        <details><summary>What do I need to get started?</summary>Send your offer and page link. If you already run ads, have the last 30 days of results ready. Sanjit will explain how to grant ad account access. Never email passwords.</details>
+        <details><summary>How much should I budget for ads?</summary>Start with what a new client is worth and your close rate. For example, if you can spend ₹5,000 to acquire a client and close one in five attended calls, your target is ₹1,000 per attended call. Sanjit can help you work backward from your numbers.</details>
+        <details><summary>When will I know whether the ads work?</summary>Clicks appear before bookings and sales. Review the first tests against your normal sales cycle, including webinar dates and time to close. There is no guaranteed timeline.</details>
+        <details><summary>How do you check conversion tracking?</summary>The Meta Pixel reports actions from the browser. Conversions API can report them from your server. We check events against actual registrations, bookings or purchases. Confirm any new technical setup with Sanjit.</details>
+        <details><summary>Do you take a percentage of my ad spend?</summary>No. Your management fee stays flat for the selected plan. Increasing your advertising budget doesn’t increase that fee.</details>
+        <details><summary>Do you work with video sales letters and direct sales?</summary>Yes. Grow Online Today also works with video sales letters that lead to a call, webinars that sell directly and low-ticket offers with a checkout.</details>
+        <details><summary>What if I need to pause or cancel?</summary>Ask Sanjit to confirm the notice period and billing arrangements before you start. Read the <a href="https://www.growonlinetoday.com/terms-conditions/">partner terms</a> and <a href="https://www.growonlinetoday.com/refund-and-return-policy">refund policy</a>.</details>
         <details><summary>Can I keep my existing landing page?</summary>Yes. Starter works if you already have a page that converts. Growth includes ongoing improvements to your current page and funnel.</details>
         <details><summary>What if I don’t have a booking system?</summary>Complete includes landing page development, booking automation and email and SMS follow-up.</details>
         <details><summary>Is the ad budget included?</summary>No. The monthly fee covers management and the services in your plan. You pay separately for advertising and third-party software.</details>
         <details><summary>Can you help with webinar leads?</summary>Yes. Tell Sanjit how registrations, attendance and sales work for your webinar so you can agree on which conversions to track.</details>
       </div>
     </div></section>
-    <section class="container end"><h2>Where do your prospects <em>drop off?</em></h2>
-      <p>Send Sanjit your coaching offer, current landing page and monthly ad budget. He’ll help you choose a plan.</p>
+    <section class="container end" id="contact"><div class="label">Finest Clients × Grow Online Today</div><h2>Where do your prospects <em>drop off?</em></h2>
+      <p>Send Sanjit your coaching offer, current landing page and monthly ad budget. He personally reviews each funnel and works with four or five clients at a time.</p>
       <a class="button" href="mailto:sanjit@growonlinetoday.com?subject=Meta%20ads%20for%20my%20coaching%20business">Email Sanjit ↗</a>
+      <a class="button" href="#plans">Compare plans ↑</a>
+      <p>Prefer to write directly? <a href="mailto:sanjit@growonlinetoday.com">sanjit@growonlinetoday.com</a></p>
       <a class="contact" href="https://www.growonlinetoday.com/">Visit Grow Online Today ↗</a>
+      <div class="trust"><span>6 client interviews</span><span>₹1 crore+ in ad spend managed last year</span><span>Flat monthly pricing</span></div>
     </section>
   </main>
 
@@ -225,10 +301,81 @@
       <div class="footer-grid">
         <div><a class="brand" href="./"><img src="finestclientslogo.png" alt="" width="38" height="38"><span>Finest <span>Clients</span></span></a><p class="footer-copy">We help Indian agencies win clients.</p></div>
         <div><div class="footer-title">Explore</div><nav class="footer-links" aria-label="Explore"><a href="client-acquisition-for-agencies.html">Client Acquisition</a><a href="halloffameofficial.html">Hall of Fame</a><a href="grow-online-today.html" aria-current="page">Agency Partner</a></nav></div>
-        <div><div class="footer-title">Legal</div><nav class="footer-links" aria-label="Legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://www.growonlinetoday.com/" target="_blank" rel="noopener external">Grow Online Today ↗</a></nav></div>
+        <div><div class="footer-title">For coaches</div><nav class="footer-links" aria-label="For coaches"><a href="#comparison">Compare services</a><a href="#plans">Monthly plans</a><a href="#results">Client stories</a><a href="#faq">FAQ</a><a href="#contact">Contact Sanjit</a></nav></div>
+        <div><div class="footer-title">Legal</div><nav class="footer-links" aria-label="Legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://www.growonlinetoday.com/" target="_blank" rel="noopener external">Grow Online Today ↗</a><a href="https://www.growonlinetoday.com/terms-conditions/">Partner terms</a><a href="https://www.growonlinetoday.com/refund-and-return-policy">Partner refund policy</a></nav></div>
       </div>
       <div class="copyright">© 2026 Finest Clients.</div>
     </div>
   </footer>
+  <nav class="quick" aria-label="Plan shortcuts" hidden>
+    <span>Meta ads for coaches · From $499 PPP/mo</span>
+    <a href="#plans">See plans</a><a class="button" href="mailto:sanjit@growonlinetoday.com?subject=Meta%20ads%20for%20my%20coaching%20business">Email Sanjit ↗</a>
+  </nav>
+  <script>
+    const toggle = document.querySelector('.menu');
+    const sections = document.querySelector('#sections');
+    function setMenu(open) {
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = open ? '×' : '☰';
+    }
+    toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+    document.addEventListener('click', e => {
+      if (!toggle.contains(e.target)) setMenu(false);
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+        setMenu(false);
+        toggle.focus();
+      }
+    });
+    sections.addEventListener('focusout', e => {
+      if (!sections.contains(e.relatedTarget) && e.relatedTarget !== toggle) setMenu(false);
+    });
+
+    // Read the same service rows and prices that appear in the comparison table.
+    const fees = document.querySelector('#fees');
+    const picker = document.querySelector('.picker');
+    const buttons = [...picker.querySelectorAll('button')];
+    const estimate = picker.querySelector('.estimate');
+    function selectPlan(index) {
+      buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(index === i)));
+      const column = index + 1;
+      const header = fees.tHead.rows[0].cells[column];
+      const name = header.firstChild.textContent.replace(' ⭐', '');
+      const price = header.querySelector('b').textContent;
+      const local = header.querySelector('small').textContent;
+      estimate.querySelector('h3').textContent = name + ' · ' + price + ' PPP / ' + local;
+      const list = estimate.querySelector('ul');
+      list.replaceChildren();
+      for (const row of fees.tBodies[0].rows) {
+        if (row.cells[column].classList.contains('excluded')) continue;
+        const item = document.createElement('li');
+        item.textContent = row.cells[0].textContent;
+        list.append(item);
+      }
+      const link = estimate.querySelector('a');
+      link.href = fees.tFoot.rows[0].cells[column].querySelector('a').href;
+      link.textContent = 'Email Sanjit about ' + name + ' ↗';
+    }
+    buttons.forEach((button, i) => button.addEventListener('click', () => selectPlan(i)));
+    selectPlan(1);
+    picker.hidden = false;
+
+    const quick = document.querySelector('.quick');
+    const hero = document.querySelector('.hero');
+    const end = document.querySelector('#contact');
+    const plans = document.querySelector('#plans');
+    function showShortcuts() {
+      const pricing = plans.getBoundingClientRect();
+      quick.hidden = hero.getBoundingClientRect().bottom > 0 ||
+        end.getBoundingClientRect().top < window.innerHeight ||
+        (pricing.top < window.innerHeight && pricing.bottom > 0);
+    }
+    const observer = new IntersectionObserver(showShortcuts);
+    observer.observe(hero);
+    observer.observe(end);
+    observer.observe(plans);
+    showShortcuts();
+  </script>
 </body>
 </html>

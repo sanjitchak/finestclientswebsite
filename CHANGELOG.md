@@ -1,5 +1,13 @@
 # Changelog
 
+## Complete the Grow Online Today partner landing page
+
+- Expanded the Finest Clients page with partner statistics, six coaching challenges, three hiring warnings, illustrated service cards, a four-stage process, an eight-row comparison and three clearly labeled creative concepts. Added six partner reviews, expanded FAQs, mobile navigation, floating shortcuts, closing contact panel and footer links.
+- The local plan preview uses the existing table for included services, PPP prices, India rates and email destinations. Growth starts selected. The table and email links work independently of the preview. Existing As Seen On logos, campaign offer and six video dialogs remain in place. No new add-ons or delivery guarantees.
+- No API, credential, cookie, form submission, billing or tracking changes. Selecting a plan only updates the page. Email links open the visitor’s mail app. Existing YouTube behavior is unchanged.
+- Checked HTML structure, internal links, JSON-LD, price and video IDs, git diff --check and Chrome at 320, 390, 768, 1024 and 1440 px. Verified the menu, shortcuts, all three plan choices, images, FAQs, contrast and desktop/mobile playback and dismissal for all six interviews. Both npm run lint and npm test returned ENOENT because this static website repository has no package.json.
+- Roll back by reverting this commit on main and letting GitHub Pages republish.
+
 ## Larger testimonial player, page contrast and India pricing
 
 - Size portrait and landscape videos to the available screen with a dark backdrop, white title and yellow close control. Keep essential player styles in the page and version the stylesheet URL to avoid stale styling. Updated text, controls, keyboard focus and pricing colors across the partner page.

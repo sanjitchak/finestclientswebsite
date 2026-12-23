@@ -13,8 +13,7 @@ const edits={'0':'Trimmed the black tail. Original price kept.','3':'4K upscale'
 const weights=[25,20,25,20,10], axes=['Hook','Story and benefit','Art direction','Offer and action','Mobile execution'];
 const stages=[['','All videos'],['Shortlist','Shortlisted'],['Revise','Needs revision'],['Hold','On hold']];
 const decisions={approved:'Approved',revise:'Needs revision',hold:'On hold'}, cssDecision={approved:'Approved',revise:'Revise',hold:'Hold'};
-const mediaHost=id=>['61','62','79','80','81','82','83','84','85','86','87','88','89','90'].includes(String(id))?'https://finest-clients-aiads-media.sanjitchakdm.chatgpt.site':origin;
-const img=id=>mediaHost(id)+'/media/'+id+'.jpg', video=(id,edit=false)=>mediaHost(id)+'/media/'+id+(edit?'-edit':'')+'.mp4'+(['3','7','23','24','34'].includes(id)?'?v=4k20':'');
+const mediaHost=id=>String(id).startsWith("n")?(+id.slice(1)<210?"https://finest-clients-trainer-ad-media.sanjitchakdm.chatgpt.site":+id.slice(1)<280?"https://finest-clients-student-ad-media.sanjitchakdm.chatgpt.site":"https://finest-clients-student-two-ad-media.sanjitchakdm.chatgpt.site"):(+id>=52&&+id<=90)?"https://finest-clients-aiads-media.sanjitchakdm.chatgpt.site":origin;const img=id=>mediaHost(id)+'/media/'+id+'.jpg', video=(id,edit=false)=>mediaHost(id)+'/media/'+id+(edit?'-edit':'')+'.mp4'+(['3','7','23','24','34'].includes(id)?'?v=4k20':'');
 for(const element of root.querySelectorAll('[data-poster]')) element.src=img(element.dataset.poster);
 let ratings={}, active, ratingOpen=false, lastSync='', syncPending=false, ratingRevision=0;
 const dialog=by('review');

@@ -841,6 +841,13 @@
             text-align: center;
         }
 
+        .fame-link {display:inline-flex;align-items:center;gap:12px;margin-top:24px;padding:12px 20px;border:1px solid #d4af37;color:#ffe537;border-radius:8px;font-weight:600;text-decoration:none}
+        .fame-link:hover,.fame-link:focus-visible {background:#ffe537;color:#141309}
+        .nav-links a,.mobile-menu a,.footer-nav a {text-decoration:none}
+        @media (min-width:768px) and (max-width:959px) {
+            .nav-links {display:none}
+            .menu-btn {display:block}
+        }
         .proof-stack {
             list-style: none;
             display: grid;
@@ -1655,14 +1662,14 @@
             gap: 8px
         }
 
-        .footer-nav button {
+        .footer-nav :is(button,a) {
             color: var(--gray-500);
             font-size: 14px;
             text-align: left;
             transition: color .3s
         }
 
-        .footer-nav button:hover {
+        .footer-nav :is(button,a):hover {
             color: #fff
         }
 
@@ -1911,6 +1918,7 @@ mark.platform-ink {
                 <div class="nav-links">
                     <button onclick="scrollToSection('home')" class="nav-link">HOME</button>
                     <button onclick="scrollToSection('proof')" class="nav-link">PROOF</button>
+                    <a class="nav-link" href="/halloffameyt.html">HALL OF FAME</a>
                     <button onclick="scrollToSection('process')" class="nav-link">PROCESS</button>
                     <button onclick="scrollToSection('faq')" class="nav-link">FAQ</button>
                     <a href="https://schedule.finestclients.com/youtube-strategy-call-with-sanjit" class="nav-cta">Get Started</a>
@@ -1934,6 +1942,7 @@ mark.platform-ink {
             <div id="mobileMenu" class="mobile-menu hidden">
                 <button onclick="scrollToSection('home'); toggleMobileMenu();" class="mobile-menu-link">Home</button>
                 <button onclick="scrollToSection('proof'); toggleMobileMenu();" class="mobile-menu-link">Proof</button>
+                <a class="mobile-menu-link" href="/halloffameyt.html" onclick="toggleMobileMenu()">Hall of Fame</a>
                 <button onclick="scrollToSection('process'); toggleMobileMenu();" class="mobile-menu-link">Process</button>
                 <button onclick="scrollToSection('faq'); toggleMobileMenu();" class="mobile-menu-link">FAQ</button>
                 <a href="https://schedule.finestclients.com/youtube-strategy-call-with-sanjit" class="mobile-menu-cta">Get Started</a>
@@ -2000,6 +2009,7 @@ mark.platform-ink {
                 <p class="section-label">PROOF</p>
                 <h2>Real Results. Real Revenue. Real Clients.</h2>
                 <p class="proof-subtitle">We don't promise followers. Here's what our clients actually got:</p>
+                <a class="fame-link" href="/halloffameyt.html">View the Hall of Fame <span aria-hidden="true">→</span></a>
             </div>
 
             <ul class="proof-stack">
@@ -2503,6 +2513,7 @@ mark.platform-ink {
                         <ul>
                             <li><button onclick="scrollToSection('home')">Home</button></li>
                             <li><button onclick="scrollToSection('proof')">Proof</button></li>
+                            <li><a href="/halloffameyt.html">Hall of Fame</a></li>
                             <li><button onclick="scrollToSection('process')">Process</button></li>
                         </ul>
                     </div>

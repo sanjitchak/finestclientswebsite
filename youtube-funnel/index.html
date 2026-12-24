@@ -2,11 +2,12 @@
 <html lang="en">
 
 <head>
+  <meta name="robots" content="noindex, nofollow, noarchive">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>YouTube Funnels - Predictable Sales Meetings</title>
-    <link rel="icon" type="image/jpeg" href="youtubefunnel.jpeg">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+    <title>Finest Clients - Predictable Sales Meetings</title>
+    <link rel="icon" type="image/png" href="https://finestclients.com/finestclientslogo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <!-- Suppress benign errors often caused by embedded video players and third-party scripts -->
     <script>
@@ -49,9 +50,6 @@
         gtag('js', new Date());
         gtag('config', 'G-GFMCSHSLCE');
     </script>
-    <script src="https://fast.wistia.com/player.js" async></script>
-    <script src="https://fast.wistia.com/embed/tigwy9r9ev.js" async type="module"></script>
-    <script src="https://fast.wistia.com/embed/rrofe22uea.js" async type="module"></script>
     <style>
         *,
         *::before,
@@ -74,7 +72,7 @@
         }
 
         ::selection {
-            background: #FF0000;
+            background: #D4AF37;
             color: #000
         }
 
@@ -101,7 +99,7 @@
         }
 
         :root {
-            --gold: #FF0000;
+            --gold: #D4AF37;
             --card: #111;
             --gray-300: #d1d5db;
             --gray-400: #9ca3af;
@@ -110,9 +108,9 @@
             --white-5: rgba(255, 255, 255, 0.05);
             --white-10: rgba(255, 255, 255, 0.1);
             --white-20: rgba(255, 255, 255, 0.2);
-            --gold-10: rgba(255, 0, 0, 0.1);
-            --gold-20: rgba(255, 0, 0, 0.2);
-            --gold-30: rgba(255, 0, 0, 0.3)
+            --gold-10: rgba(212, 175, 55, 0.1);
+            --gold-20: rgba(212, 175, 55, 0.2);
+            --gold-30: rgba(212, 175, 55, 0.3)
         }
 
         ::-webkit-scrollbar {
@@ -271,25 +269,21 @@
         }
 
         .logo {
-            display: flex;
-            align-items: center;
-            width: 220px;
-            height: 68px;
+            font-size: 20px;
+            font-weight: 900;
+            letter-spacing: -0.05em;
+            color: #fff;
             cursor: pointer
         }
 
         @media(min-width:768px) {
             .logo {
-                width: 280px;
-                height: 84px
+                font-size: 24px
             }
         }
 
-        .brand-logo-img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            object-position: left center
+        .logo-accent {
+            color: var(--gold)
         }
 
         .nav-links {
@@ -561,8 +555,8 @@
         .hero-promise-box {
             margin: 0 auto 12px;
             padding: 16px 24px;
-            background: rgba(255, 0, 0, 0.1);
-            border: 1px solid rgba(255, 0, 0, 0.3);
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.3);
             border-radius: 12px;
             display: inline-block;
             backdrop-filter: blur(8px);
@@ -570,7 +564,7 @@
             color: #fff;
             font-size: 16px;
             line-height: 1.6;
-            box-shadow: 0 4px 20px rgba(255, 0, 0, 0.1);
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.1);
             max-width: 700px;
             white-space: normal;
         }
@@ -680,6 +674,65 @@
             border-color: #fff;
         }
         
+        /* As Featured In Section */
+        .featured-section {
+            background-color: #ffffff;
+            padding: 48px 16px;
+            text-align: center;
+        }
+
+        .featured-title {
+            color: #9ca3af;
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 36px;
+        }
+
+        .featured-logos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .featured-logo-link {
+            display: block;
+            transition: all 0.3s ease;
+        }
+
+        .featured-logo-link img {
+            height: 40px;
+            width: auto;
+            filter: grayscale(100%) opacity(60%);
+            transition: all 0.3s ease;
+        }
+
+        .featured-logo-link:hover img {
+            filter: grayscale(0%) opacity(100%);
+            transform: scale(1.05);
+        }
+
+        .featured-logo-dj img { height: 26px; }
+        .featured-logo-fox img { height: 38px; }
+        .featured-logo-cbs img { height: 42px; }
+        .featured-logo-abc img { height: 46px; }
+        .featured-logo-nbc img { height: 50px; }
+
+        @media(min-width: 768px) {
+            .featured-section { padding: 64px 24px; }
+            .featured-logos { gap: 64px; }
+            .featured-logo-dj img { height: 32px; }
+            .featured-logo-fox img { height: 44px; }
+            .featured-logo-cbs img { height: 50px; }
+            .featured-logo-abc img { height: 54px; }
+            .featured-logo-nbc img { height: 58px; }
+        }
+
         .section {
             padding: 64px 0
         }
@@ -737,387 +790,6 @@
             font-size: 18px;
         }
 
-        .showcase-section {
-            position: relative;
-            overflow: hidden;
-            background:
-                linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px),
-                radial-gradient(circle at 50% 0%, rgba(255,0,0,0.13), transparent 34%),
-                #000;
-            background-size: 96px 96px, 96px 96px, 100% 100%, auto;
-        }
-
-        .showcase-section::before,
-        .showcase-section::after {
-            content: "";
-            position: absolute;
-            left: 0;
-            right: 0;
-            height: 140px;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .showcase-section::before {
-            top: 0;
-            background: linear-gradient(#000, transparent);
-        }
-
-        .showcase-section::after {
-            bottom: 0;
-            background: linear-gradient(transparent, #000);
-        }
-
-        .showcase-section > .container {
-            position: relative;
-            z-index: 1;
-        }
-
-        .youtube-heading {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 18px;
-        }
-
-        .youtube-heading svg {
-            width: 58px;
-            height: 42px;
-            flex: 0 0 auto;
-            filter: drop-shadow(0 0 20px rgba(255,255,255,0.18));
-        }
-
-        .results-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 26px;
-            max-width: 1040px;
-            margin: 48px auto 0;
-        }
-
-        @media(min-width: 640px) {
-            .results-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
-        }
-
-        @media(min-width: 1024px) {
-            .results-grid {
-                grid-template-columns: repeat(3, minmax(0, 1fr));
-            }
-        }
-
-        .result-card {
-            min-height: 0;
-            background: transparent;
-            color: #050505;
-            border-radius: 26px;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            aspect-ratio: 1;
-            transition: transform .3s, box-shadow .3s;
-        }
-
-        .result-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 22px 44px rgba(0,0,0,0.68), 0 0 28px rgba(255,0,0,0.18);
-        }
-
-        .result-card-img {
-            width: 100%;
-            height: 100%;
-            display: block;
-            object-fit: contain;
-            border-radius: 28px;
-            filter: drop-shadow(0 18px 28px rgba(255,255,255,0.08));
-        }
-
-        .testimonials-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            margin-top: 52px;
-            border: 1px solid rgba(255,255,255,0.36);
-            border-left: 0;
-            border-right: 0;
-            background: rgba(0,0,0,0.48);
-        }
-
-        @media(min-width: 900px) {
-            .testimonials-grid {
-                grid-template-columns: repeat(3, minmax(0, 1fr));
-            }
-        }
-
-        .testimonial-panel {
-            min-height: 430px;
-            padding: 64px 26px 56px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            border-top: 1px solid rgba(255,255,255,0.18);
-        }
-
-        .testimonial-panel:first-child {
-            border-top: 0;
-        }
-
-        @media(min-width: 900px) {
-            .testimonial-panel {
-                border-top: 0;
-                border-left: 1px solid rgba(255,255,255,0.36);
-            }
-
-            .testimonial-panel:first-child {
-                border-left: 0;
-            }
-        }
-
-        .testimonial-avatar {
-            width: 92px;
-            height: 92px;
-            border-radius: 50%;
-            object-fit: cover;
-            margin-bottom: 22px;
-            box-shadow: 0 0 0 1px rgba(255,255,255,0.18), 0 12px 26px rgba(0,0,0,0.48);
-        }
-
-        .testimonial-name {
-            font-size: 25px;
-            font-weight: 800;
-            line-height: 1.05;
-            color: #fff;
-        }
-
-        .testimonial-role,
-        .testimonial-stat {
-            font-size: 15px;
-            line-height: 1.3;
-            color: #fff;
-        }
-
-        .testimonial-quote {
-            max-width: 340px;
-            margin-top: 26px;
-            color: #f5f5f5;
-            font-size: 21px;
-            line-height: 1.65;
-            font-weight: 400;
-        }
-
-        .video-testimonial-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 28px;
-            max-width: 760px;
-            margin: 48px auto 0;
-        }
-
-        @media(min-width: 760px) {
-            .video-testimonial-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
-        }
-
-        .video-testimonial-card {
-            overflow: hidden;
-            border: 1px solid rgba(255,255,255,0.14);
-            border-radius: 18px;
-            background: #050505;
-            box-shadow: 0 18px 40px rgba(0,0,0,0.48), 0 0 34px rgba(255,0,0,0.08);
-        }
-
-        .video-testimonial-card wistia-player {
-            width: 100%;
-            display: block;
-        }
-
-        wistia-player[media-id='tigwy9r9ev']:not(:defined),
-        wistia-player[media-id='rrofe22uea']:not(:defined) {
-            background: center / contain no-repeat;
-            display: block;
-            filter: blur(5px);
-            padding-top: 177.78%;
-        }
-
-        wistia-player[media-id='tigwy9r9ev']:not(:defined) {
-            background-image: url('https://fast.wistia.com/embed/medias/tigwy9r9ev/swatch');
-        }
-
-        wistia-player[media-id='rrofe22uea']:not(:defined) {
-            background-image: url('https://fast.wistia.com/embed/medias/rrofe22uea/swatch');
-        }
-
-        .work-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 0;
-            margin-top: 56px;
-            background: #000;
-        }
-
-        @media(min-width: 760px) {
-            .work-grid {
-                grid-template-columns: repeat(3, minmax(0, 1fr));
-            }
-        }
-
-        .work-tile {
-            position: relative;
-            display: block;
-            overflow: hidden;
-            min-height: 220px;
-            width: 100%;
-            border-radius: 0;
-            border: 1px solid rgba(255,255,255,0.08);
-            background: #070707;
-            box-shadow: 0 18px 36px rgba(0,0,0,0.45);
-            cursor: pointer;
-        }
-
-        @media(min-width: 760px) {
-            .work-tile {
-                min-height: 300px;
-            }
-
-            .work-tile.wide {
-                grid-column: span 1;
-            }
-
-            .work-tile.tall {
-                grid-column: 3;
-                grid-row: span 2;
-            }
-        }
-
-        .work-tile img,
-        .work-tile video {
-            width: 100%;
-            height: 100%;
-            min-height: inherit;
-            transition: transform .35s, filter .35s;
-        }
-
-        .work-tile img {
-            object-fit: contain;
-            background: #000;
-        }
-
-        .work-tile video {
-            object-fit: cover;
-        }
-
-        .work-tile:hover img,
-        .work-tile:hover video {
-            transform: scale(1.035);
-            filter: brightness(1.08);
-        }
-
-        .play-badge {
-            position: absolute;
-            left: 50%;
-            top: 50%;
-            width: 58px;
-            height: 58px;
-            border-radius: 50%;
-            transform: translate(-50%, -50%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: rgba(255,255,255,0.28);
-            color: #fff;
-            backdrop-filter: blur(4px);
-            box-shadow: 0 0 30px rgba(0,0,0,0.35);
-        }
-
-        .work-tile:not(.video-tile) .play-badge {
-            display: none;
-        }
-
-        .play-badge::before {
-            content: "";
-            width: 0;
-            height: 0;
-            border-top: 12px solid transparent;
-            border-bottom: 12px solid transparent;
-            border-left: 18px solid currentColor;
-            margin-left: 5px;
-        }
-
-        .brand-wall {
-            margin-top: 48px;
-            padding: 44px 28px;
-            border: 1px solid rgba(255,255,255,0.12);
-            background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.035));
-            box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 24px 50px rgba(0,0,0,0.38);
-        }
-
-        .brand-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 18px;
-            align-items: center;
-        }
-
-        @media(min-width: 640px) {
-            .brand-grid {
-                grid-template-columns: repeat(3, minmax(0, 1fr));
-            }
-        }
-
-        @media(min-width: 920px) {
-            .brand-grid {
-                grid-template-columns: repeat(5, minmax(0, 1fr));
-            }
-        }
-
-        .brand-item {
-            min-height: 108px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 18px;
-            background: rgba(255,255,255,0.94);
-            border: 1px solid rgba(255,255,255,0.12);
-            transition: transform .3s, box-shadow .3s;
-        }
-
-        .brand-item:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 14px 28px rgba(255,0,0,0.14);
-        }
-
-        .brand-item img {
-            width: 100%;
-            max-width: 150px;
-            max-height: 76px;
-            object-fit: contain;
-        }
-
-        @media(max-width: 640px) {
-            .youtube-heading {
-                flex-direction: column;
-                gap: 10px;
-            }
-
-            .showcase-section {
-                background-size: 68px 68px, 68px 68px, 100% 100%, auto;
-            }
-
-            .testimonial-quote {
-                font-size: 18px;
-            }
-
-            .brand-wall {
-                padding: 24px 14px;
-            }
-        }
-
         /* Proof Section Stacking Cards */
         .proof-section {
             padding: 0;
@@ -1133,8 +805,8 @@
         @media(max-width:767px) {
             .proof-section {
                 --card-height: auto;
-                --card-margin: 18px;
-                --card-top-offset: 0px;
+                --card-margin: 24px;
+                --card-top-offset: 1.2em;
             }
         }
 
@@ -1162,26 +834,6 @@
             }
         }
 
-        @media(max-width:767px) {
-            .proof-header {
-                padding: 48px 22px 24px;
-            }
-
-            .proof-section h2 {
-                font-size: 34px;
-                line-height: 1.08;
-                max-width: 100%;
-                overflow-wrap: normal;
-            }
-
-            .proof-subtitle {
-                font-size: 17px;
-                max-width: 340px;
-                margin-left: auto;
-                margin-right: auto;
-            }
-        }
-
         .proof-subtitle {
             font-size: 18px;
             font-weight: 500;
@@ -1206,9 +858,9 @@
         }
         @media(max-width:767px) {
             .proof-stack { 
-                width: calc(100% - 32px); 
+                width: 95%; 
                 grid-template-rows: auto;
-                padding-bottom: 24px;
+                padding-bottom: 32px;
             }
         }
 
@@ -1237,14 +889,13 @@
             display: block;
         }
         .proof-card:hover {
-            box-shadow: 0 0.2em 1em rgba(0,0,0,0.15), 0 1em 2.5em rgba(0,0,0,0.25), 0 0 40px rgba(255, 0, 0,0.08);
+            box-shadow: 0 0.2em 1em rgba(0,0,0,0.15), 0 1em 2.5em rgba(0,0,0,0.25), 0 0 40px rgba(212,175,55,0.08);
         }
 
         @media(max-width:767px) {
             .proof-card {
                 display: block;
-                height: 54vh;
-                min-height: 420px;
+                height: 70vh;
             }
         }
 
@@ -1376,6 +1027,7 @@
         }
         .filter-icon { flex-shrink: 0; font-size: 18px; margin-top: 2px; }
 
+        /* NEW FOUNDER SECTION UI */
         .founder-section-wrapper {
             text-align: left;
             max-width: 900px;
@@ -1465,6 +1117,7 @@
             color: #fff;
             border-color: #3B82F6;
         }
+        
         .founder-stats-grid {
             display: flex;
             flex-direction: column;
@@ -1490,6 +1143,7 @@
         }
         .founder-stat-num { font-size: 32px; font-weight: 800; color: #3B82F6; line-height: 1.2; }
         .founder-stat-label { font-size: 12px; color: #64748B; font-weight: 700; text-transform: uppercase; margin-top: 8px; letter-spacing: 0.5px;}
+
         .stat-box-yt {
             background: linear-gradient(135deg, #FF0000 0%, #CC0000 100%);
             box-shadow: 0 4px 15px rgba(255, 0, 0, 0.2);
@@ -1497,6 +1151,7 @@
         }
         .stat-box-yt .founder-stat-num { color: #fff; }
         .stat-box-yt .founder-stat-label { color: rgba(255,255,255,0.9); }
+
         .stat-box-ig {
             background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
             box-shadow: 0 4px 15px rgba(220, 39, 67, 0.2);
@@ -1504,12 +1159,15 @@
         }
         .stat-box-ig .founder-stat-num { color: #fff; }
         .stat-box-ig .founder-stat-label { color: rgba(255,255,255,0.9); }
+
         .founder-bio {
             color: var(--gray-300);
             font-size: 16px;
             line-height: 1.6;
         }
         .founder-bio p { margin-bottom: 16px; }
+
+        /* Social Link Pills */
         .social-pill-container {
             display: flex;
             flex-wrap: wrap;
@@ -1973,9 +1631,14 @@
         }
 
         .footer-brand {
-            width: 260px;
-            height: 156px;
+            font-size: 24px;
+            font-weight: 900;
+            letter-spacing: -0.05em;
             margin-bottom: 16px
+        }
+
+        .footer-brand-accent {
+            color: var(--gold)
         }
 
         .footer-desc {
@@ -2051,44 +1714,13 @@
             max-width: 896px
         }
 
-        .modal video,
-        .modal img {
+        .modal video {
             width: 100%;
             height: auto;
             border-radius: 8px;
             box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
             cursor: default;
             border: 1px solid var(--white-10)
-        }
-
-        .work-modal {
-            z-index: 180;
-            background: rgba(0, 0, 0, 0.92);
-        }
-
-        .work-modal-content {
-            max-width: min(1180px, 94vw);
-            max-height: 88vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .work-modal-media {
-            width: 100%;
-            max-height: 88vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .work-modal-media img,
-        .work-modal-media video {
-            width: auto;
-            max-width: 100%;
-            max-height: 88vh;
-            object-fit: contain;
-            background: #000;
         }
 
         .modal-close {
@@ -2221,35 +1853,54 @@
             }
         }
 
-    </style>
+    /* Visual pass guided by Unslop by Damir Sokolovsky, CC BY 4.0
+   https://github.com/heydamir/unslop */
+:root{--gold:#e5e5e6;--gold-30:#ffffff30}
+body,body .navbar,body .navbar.scrolled{background:#101113}
+body .navbar{border-bottom:1px solid #ffffff1a}
+body .logo-accent,body .footer-brand-accent{color:#d4af37}
+body .hero{background:#101113;cursor:auto;min-height:auto;padding:144px max(24px,calc((100% - 1320px)/2)) 80px;gap:48px}
+.hero .hero-content{margin:0;padding:0;text-align:left;align-items:start;flex:1;min-width:0}
+.hero .hero-badge{color:#ddd;background:none;letter-spacing:0;padding:0;border:none;box-shadow:none;margin-bottom:24px;text-transform:none}
+.hero .hero-badge-text{color:#ddd;letter-spacing:0;font-size:14px;text-transform:none;white-space:normal;line-height:1.6;font-weight:500}
+.hero-badge-dot{display:none}
+.hero .hero-title{font-size:clamp(36px,3.2vw,52px);line-height:1.08;font-weight:600;letter-spacing:-.04em;margin:0 0 24px;text-wrap:balance}
+.hero .hero-desc,.hero .hero-promise-box{font-size:17px;line-height:1.55;color:#ced0d3;font-weight:400;margin:12px 0 0;padding:0;background:none;border:none;text-align:left;box-shadow:none}
+.hero .hero-buttons{justify-content:start!important;gap:16px;flex-wrap:wrap}
+body :is(.btn-primary,.mobile-menu-cta,.nav-cta,.cta-btn,.btn-secondary){display:inline-flex;align-items:center;justify-content:center;background:#fafafa;color:#131415;border-radius:8px;padding:16px 20px;text-decoration:none;letter-spacing:0;text-transform:none;font-weight:600;font-size:16px;line-height:1.3;box-shadow:none;transition:background-color .16s}
+body .nav-cta{padding:12px 20px}
+body .btn-secondary{background:transparent;color:white;border:1px solid #ffffff40}
+body :is(.btn-primary,.mobile-menu-cta,.nav-cta,.cta-btn,.btn-secondary):hover{background:#dedede;color:#111;transform:none;box-shadow:none}
+.channel{display:block;width:48%;text-decoration:none;color:#c7c9cc;font-size:14px}
+.channel img{display:block;width:100%;border-radius:12px 12px 0 0}
+.channel:before{display:none}
+.channel span{display:block;padding-top:16px;border-top:3px solid #e13936}
+:focus-visible{outline:3px solid #dcad36;outline-offset:4px}
+body .fade-in{opacity:1;transform:none;transition:none}
+body :is(.proof-card,.timeline-step,.social-pill,.founder-connect-btn,.process-line,.process-dot,.faq-item,.you-record-item){box-shadow:none;animation:none;transition:color .16s,background-color .16s}
+body :is(.social-pill,.founder-connect-btn){background:#232426;color:white;border-radius:8px}
+body :is(h2,h3,h4,.section-title,.faq-question){font-weight:600;letter-spacing:normal}
+@media(max-width:1000px){
+body .hero{flex-direction:column;padding:112px 24px 56px;gap:40px}
+.hero .hero-content,.channel{width:100%;max-width:680px}
+.hero .hero-title{font-size:clamp(30px,6vw,44px)}
+.hero .hero-buttons{gap:12px}
+}
+@media(max-width:520px){.hero .hero-buttons>*{width:100%}.hero .hero-badge{height:auto;width:100%}}
+</style>
 </head>
 
 <body>
-    <div id="workModal" class="modal work-modal" onclick="closeWorkModal()">
-        <div class="modal-content work-modal-content" onclick="event.stopPropagation()">
-            <button onclick="closeWorkModal()" class="modal-close" aria-label="Close preview">
-                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="18" y1="6" x2="6" y2="18"></line>
-                    <line x1="6" y1="6" x2="18" y2="18"></line>
-                </svg>
-            </button>
-            <div id="workModalMedia" class="work-modal-media"></div>
-        </div>
-    </div>
-
     <div id="landingPage">
         <nav id="navbar" class="navbar">
             <div class="navbar-inner">
-                <div class="logo" onclick="scrollToSection('home')">
-                    <img src="youtubefunnels-logo.png" alt="YouTube Funnels" class="brand-logo-img">
-                </div>
+                <div class="logo" onclick="scrollToSection('home')">FINEST<span class="logo-accent">CLIENTS</span></div>
                 <div class="nav-links">
                     <button onclick="scrollToSection('home')" class="nav-link">HOME</button>
                     <button onclick="scrollToSection('proof')" class="nav-link">PROOF</button>
                     <button onclick="scrollToSection('process')" class="nav-link">PROCESS</button>
                     <button onclick="scrollToSection('faq')" class="nav-link">FAQ</button>
-                    <a href="https://wa.me/919289203205?text=Hi%2C%20I%27d%20like%20to%20book%20a%20strategy%20call%20with%20YouTube%20Funnels." target="_blank" rel="noopener noreferrer" class="nav-cta">Get Started</a>
+                    <a href="apply.html" class="nav-cta">Get Started</a>
                 </div>
                 <button id="menuBtn" class="menu-btn" onclick="toggleMobileMenu()">
                     <svg id="menuIcon" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
@@ -2272,18 +1923,12 @@
                 <button onclick="scrollToSection('proof'); toggleMobileMenu();" class="mobile-menu-link">Proof</button>
                 <button onclick="scrollToSection('process'); toggleMobileMenu();" class="mobile-menu-link">Process</button>
                 <button onclick="scrollToSection('faq'); toggleMobileMenu();" class="mobile-menu-link">FAQ</button>
-                <a href="https://wa.me/919289203205?text=Hi%2C%20I%27d%20like%20to%20book%20a%20strategy%20call%20with%20YouTube%20Funnels." target="_blank" rel="noopener noreferrer" onclick="toggleMobileMenu();" class="mobile-menu-cta">Get Started</a>
+                <a href="apply.html" class="mobile-menu-cta">Get Started</a>
             </div>
         </nav>
 
         <!-- 1. HERO SECTION -->
         <section id="home" class="hero">
-            <div class="hero-bg" id="hero-bg-container">
-                <!-- Liquid Ether Fluid Simulation Background -->
-                <div id="liquid-ether-container"></div>
-                <div class="hero-glow"></div>
-                <div class="hero-glow-2"></div>
-            </div>
             <div class="hero-content">
                 <div class="fade-in">
                     <div class="hero-badge"><span class="hero-badge-dot"><span class="hero-badge-dot-ping"></span><span
@@ -2301,8 +1946,36 @@
                     </div>
 
                     <div class="hero-buttons" style="margin-top: 32px; justify-content: center;">
-                        <a href="https://wa.me/919289203205?text=Hi%2C%20I%27d%20like%20to%20book%20a%20strategy%20call%20with%20YouTube%20Funnels." target="_blank" rel="noopener noreferrer" class="btn-primary">Book Your Strategy Call</a>
+                        <a href="apply.html" class="btn-primary">Book Your Strategy Call</a>
                         <button onclick="scrollToSection('process')" class="btn-secondary">See How It Works</button>
+                    </div>
+                </div>
+            </div>
+            <a class="channel" href="https://www.youtube.com/@Arunmsharma" target="_blank" rel="noopener noreferrer">
+                <img src="https://finestclients.com/asset/images/arun.png" alt="Arun Sharma’s YouTube channel">
+                <span>Arun Sharma, CAT Career Coaching</span>
+            </a>
+        </section>
+
+        <!-- 2. AS FEATURED IN SECTION -->
+        <section class="featured-section">
+            <div class="container fade-in">
+                <h3 class="featured-title">As Featured In</h3>
+                <div class="featured-logos">
+                    <div class="featured-logo-link featured-logo-fox">
+                        <img src="https://finestclients.com/asset/fox-removebg-preview.png" alt="Fox">
+                    </div>
+                    <div class="featured-logo-link featured-logo-abc">
+                        <img src="https://finestclients.com/asset/abc-removebg-preview.png" alt="ABC">
+                    </div>
+                    <div class="featured-logo-link featured-logo-cbs">
+                        <img src="https://finestclients.com/asset/cbs-removebg-preview.png" alt="CBS">
+                    </div>
+                    <div class="featured-logo-link featured-logo-nbc">
+                        <img src="https://finestclients.com/asset/nbc-removebg-preview.png" alt="NBC">
+                    </div>
+                    <div class="featured-logo-link featured-logo-dj">
+                        <img src="https://finestclients.com/asset/digitaljournal.webp" alt="Digital Journal">
                     </div>
                 </div>
             </div>
@@ -2323,7 +1996,7 @@
                         <span class="proof-card-num">1</span>
                         <div class="proof-card-img-wrap">
                             <div class="proof-img-title">Arun Sharma, CAT Career Coaching</div>
-                            <img src="asset/arun.jpg" alt="Arun Sharma YouTube Analytics">
+                            <img src="https://finestclients.com/asset/arun.jpg" alt="Arun Sharma YouTube Analytics">
                         </div>
                     </a>
                 </li>
@@ -2334,7 +2007,7 @@
                         <span class="proof-card-num">2</span>
                         <div class="proof-card-img-wrap">
                             <div class="proof-img-title">Authority IO, Online Business Coaching</div>
-                            <img src="asset/authority.jpg" alt="Authority IO YouTube Analytics">
+                            <img src="https://finestclients.com/asset/authority.jpg" alt="Authority IO YouTube Analytics">
                         </div>
                     </a>
                 </li>
@@ -2345,167 +2018,11 @@
                         <span class="proof-card-num">3</span>
                         <div class="proof-card-img-wrap">
                             <div class="proof-img-title">Ryan Jackson, B2B Service Operations Coach</div>
-                            <img src="asset/ryan.jpg" alt="Ryan Jackson YouTube Analytics">
+                            <img src="https://finestclients.com/asset/ryan.jpg" alt="Ryan Jackson YouTube Analytics">
                         </div>
                     </a>
                 </li>
             </ul>
-        </section>
-
-        <!-- VIEW CASE STUDY RESULTS -->
-        <section id="client-results" class="section showcase-section section-border-b">
-            <div class="container" style="text-align:center">
-                <div class="fade-in">
-                    <p class="section-label">CLIENT RESULTS</p>
-                    <h2 class="section-title youtube-heading">
-                        <span>Check Out These Results From Our Clients</span>
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 48" aria-hidden="true">
-                            <path fill="#fff" d="M66.52 7.5a8.35 8.35 0 0 0-5.88-5.9C55.45.2 34.6.2 34.6.2S13.76.2 8.56 1.6A8.35 8.35 0 0 0 2.68 7.5C1.28 12.7 1.28 23.56 1.28 23.56s0 10.86 1.4 16.06a8.35 8.35 0 0 0 5.88 5.9c5.2 1.4 26.04 1.4 26.04 1.4s20.85 0 26.04-1.4a8.35 8.35 0 0 0 5.88-5.9c1.4-5.2 1.4-16.06 1.4-16.06s0-10.86-1.4-16.06Z"/>
-                            <path fill="#000" d="M28.1 33.7V13.42l17.82 10.14L28.1 33.7Z"/>
-                        </svg>
-                    </h2>
-                </div>
-                <div class="results-grid fade-in">
-                    <article class="result-card">
-                        <img src="viewscasestudy/hungryfam.avif" alt="Hungry Fam result card" class="result-card-img">
-                    </article>
-                    <article class="result-card">
-                        <img src="viewscasestudy/emma.avif" alt="Emma Ding result card" class="result-card-img">
-                    </article>
-                    <article class="result-card">
-                        <img src="viewscasestudy/Arun.avif" alt="Arun Sharma result card" class="result-card-img">
-                    </article>
-                    <article class="result-card">
-                        <img src="viewscasestudy/vinit.avif" alt="Vinit Kapoor result card" class="result-card-img">
-                    </article>
-                    <article class="result-card">
-                        <img src="viewscasestudy/rahil.avif" alt="Rahil Zafar result card" class="result-card-img">
-                    </article>
-                    <article class="result-card">
-                        <img src="viewscasestudy/madchem.avif" alt="MadChem Classes result card" class="result-card-img">
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- WRITTEN TESTIMONIALS -->
-        <section id="written-testimonials" class="section showcase-section section-border-b">
-            <div class="container" style="text-align:center">
-                <div class="fade-in">
-                    <p class="section-label">WRITTEN TESTIMONIALS</p>
-                    <h2 class="section-title">What Clients Say After The System Starts Working</h2>
-                </div>
-                <div class="testimonials-grid fade-in">
-                    <article class="testimonial-panel">
-                        <img src="writtentestimonials/hungryphoto.avif" alt="Hungry FAM" class="testimonial-avatar">
-                        <h3 class="testimonial-name">Hungry FAM</h3>
-                        <p class="testimonial-role">Content Creator</p>
-                        <p class="testimonial-stat">9.06M subscribers</p>
-                        <p class="testimonial-quote">"Joining forces with Finest Edit was the best decision for our YouTube channel. With their expertise, we hit two million subscribers faster than we ever imagined."</p>
-                    </article>
-                    <article class="testimonial-panel">
-                        <img src="writtentestimonials/gautamphoto.avif" alt="Gautam Sharma" class="testimonial-avatar">
-                        <h3 class="testimonial-name">Gautam Sharma</h3>
-                        <p class="testimonial-role">Creative Director</p>
-                        <p class="testimonial-stat">Gerbil Films</p>
-                        <p class="testimonial-quote">"The video editing services provided by FinestEdit were outstanding. They were always on time, never delayed any project, happy to be their customer."</p>
-                    </article>
-                    <article class="testimonial-panel">
-                        <img src="writtentestimonials/lalitphoto.avif" alt="Lalit Taneja" class="testimonial-avatar">
-                        <h3 class="testimonial-name">Lalit Taneja</h3>
-                        <p class="testimonial-role">Anxiety coach</p>
-                        <p class="testimonial-stat">50,000 followers</p>
-                        <p class="testimonial-quote">"Yash really helped us generate over 120 leads monthly through Instagram, and we also gained a massive number of followers. We're really happy with the professional culture and expertise shared by the team."</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- VIDEO TESTIMONIALS -->
-        <section class="section showcase-section section-border-b">
-            <div class="container" style="text-align:center">
-                <div class="fade-in">
-                    <p class="section-label">VIDEO TESTIMONIALS</p>
-                    <h2 class="section-title">More Client Wins, In Their Own Words</h2>
-                </div>
-                <div class="video-testimonial-grid fade-in">
-                    <div class="video-testimonial-card">
-                        <wistia-player media-id="tigwy9r9ev" aspect="0.5625"></wistia-player>
-                    </div>
-                    <div class="video-testimonial-card">
-                        <wistia-player media-id="rrofe22uea" aspect="0.5625"></wistia-player>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CASE STUDY PICTURES -->
-        <section id="known-work" class="section showcase-section section-border-b">
-            <div class="container" style="text-align:center; max-width:1440px">
-                <div class="fade-in">
-                    <p class="section-label">CASE STUDY PICTURES</p>
-                    <h2 class="section-title" style="font-size:clamp(44px, 8vw, 112px); font-weight:900; line-height:.95;">Our Known Work</h2>
-                </div>
-                <div class="work-grid fade-in">
-                    <a class="work-tile wide" href="casestudypictures/chandra.avif" onclick="event.preventDefault(); openWorkModal('casestudypictures/chandra.avif', 'image', 'Tollay Premium Tea creative')">
-                        <img src="casestudypictures/chandra.avif" alt="Tollay Premium Tea creative">
-                    </a>
-                    <a class="work-tile wide" href="casestudypictures/anoop.avif" onclick="event.preventDefault(); openWorkModal('casestudypictures/anoop.avif', 'image', 'Dhanwantri Pharmaceutical creative')">
-                        <img src="casestudypictures/anoop.avif" alt="Dhanwantri Pharmaceutical creative">
-                    </a>
-                    <a class="work-tile video-tile tall" href="casestudypictures/home1.mp4" onclick="event.preventDefault(); openWorkModal('casestudypictures/home1.mp4', 'video', 'Munshi Panna video')">
-                        <video src="casestudypictures/home1.mp4" muted loop playsinline autoplay preload="metadata"></video>
-                        <span class="play-badge" aria-hidden="true">&nbsp;</span>
-                    </a>
-                    <a class="work-tile wide" href="casestudypictures/chandraprakash.avif" onclick="event.preventDefault(); openWorkModal('casestudypictures/chandraprakash.avif', 'image', 'Chandraprakash campaign creative')">
-                        <img src="casestudypictures/chandraprakash.avif" alt="Chandraprakash campaign creative">
-                    </a>
-                    <a class="work-tile wide" href="casestudypictures/premium.avif" onclick="event.preventDefault(); openWorkModal('casestudypictures/premium.avif', 'image', 'Tollay Premium mountain campaign creative')">
-                        <img src="casestudypictures/premium.avif" alt="Tollay Premium mountain campaign creative">
-                    </a>
-                    <a class="work-tile video-tile wide" href="casestudypictures/home2.mp4" onclick="event.preventDefault(); openWorkModal('casestudypictures/home2.mp4', 'video', 'Case study video')">
-                        <video src="casestudypictures/home2.mp4" muted loop playsinline autoplay preload="metadata"></video>
-                        <span class="play-badge" aria-hidden="true">&nbsp;</span>
-                    </a>
-                    <a class="work-tile video-tile wide" href="casestudypictures/home3.mp4" onclick="event.preventDefault(); openWorkModal('casestudypictures/home3.mp4', 'video', 'Case study video')">
-                        <video src="casestudypictures/home3.mp4" muted loop playsinline autoplay preload="metadata"></video>
-                        <span class="play-badge" aria-hidden="true">&nbsp;</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- BRAND WALL -->
-        <section id="brands" class="section showcase-section section-border-b">
-            <div class="container" style="text-align:center">
-                <div class="fade-in">
-                    <p class="section-label">BRANDS</p>
-                    <h2 class="section-title">Our Past Happy Clients</h2>
-                </div>
-                <div class="brand-wall fade-in">
-                    <div class="brand-grid">
-                        <div class="brand-item"><img src="asset/images/1.png" alt="Client brand logo 1"></div>
-                        <div class="brand-item"><img src="asset/images/2.png" alt="Client brand logo 2"></div>
-                        <div class="brand-item"><img src="asset/images/3.png" alt="Client brand logo 3"></div>
-                        <div class="brand-item"><img src="asset/images/4.png" alt="Client brand logo 4"></div>
-                        <div class="brand-item"><img src="asset/images/5.png" alt="Client brand logo 5"></div>
-                        <div class="brand-item"><img src="asset/images/6.png" alt="Client brand logo 6"></div>
-                        <div class="brand-item"><img src="asset/images/7.png" alt="Client brand logo 7"></div>
-                        <div class="brand-item"><img src="asset/images/8.png" alt="Client brand logo 8"></div>
-                        <div class="brand-item"><img src="asset/images/9.png" alt="Client brand logo 9"></div>
-                        <div class="brand-item"><img src="asset/images/10.png" alt="Client brand logo 10"></div>
-                        <div class="brand-item"><img src="asset/images/11.png" alt="Client brand logo 11"></div>
-                        <div class="brand-item"><img src="asset/images/12.png" alt="Client brand logo 12"></div>
-                        <div class="brand-item"><img src="asset/images/13.png" alt="Client brand logo 13"></div>
-                        <div class="brand-item"><img src="asset/images/14.png" alt="Client brand logo 14"></div>
-                        <div class="brand-item"><img src="asset/images/15.png" alt="Client brand logo 15"></div>
-                        <div class="brand-item"><img src="asset/images/16.png" alt="Client brand logo 16"></div>
-                        <div class="brand-item"><img src="asset/images/17.png" alt="Client brand logo 17"></div>
-                        <div class="brand-item"><img src="asset/images/18.png" alt="Client brand logo 18"></div>
-                        <div class="brand-item"><img src="asset/images/19.png" alt="Client brand logo 19"></div>
-                    </div>
-                </div>
-            </div>
         </section>
 
         <!-- WHO IS THIS FOR -->
@@ -2663,19 +2180,19 @@
             </div>
         </section>
 
-        <!-- WHO WE ARE / FINEST EDIT PROOF -->
+        <!-- WHO WE ARE / FOUNDER -->
         <section class="section" style="background:#000">
             <div class="container">
                 <div class="fade-in founder-section-wrapper">
                     <p class="founder-section-label">BUILT BY SOMEONE WHO'S DONE IT</p>
-                    <h3 class="founder-title-name">Yash Sharma</h3>
-                    <p class="founder-title-role">FINEST EDIT</p>
+                    <h3 class="founder-title-name">Mousam Chatterjee</h3>
+                    <p class="founder-title-role">FOUNDER, FINEST CLIENTS</p>
 
                     <div class="founder-profile-card">
                         <div class="founder-header">
                             <div class="founder-left-col">
-                                <img src="yash.jpeg" alt="Yash Sharma" class="founder-avatar">
-                                <a href="https://www.linkedin.com/in/yash-sharma-finestedit/" target="_blank" rel="noopener noreferrer" class="founder-connect-btn">
+                                <img src="https://finestclients.com/asset/mousam.jpeg" alt="Mousam Chatterjee" class="founder-avatar">
+                                <a href="https://www.linkedin.com/in/mousamch/" target="_blank" rel="noopener noreferrer" class="founder-connect-btn">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
                                     Connect on LinkedIn
                                 </a>
@@ -2956,7 +2473,7 @@
             <div class="fade-in container" style="max-width:896px">
                 <h2>Stop Relying on Paid Ads, Referrals, or Cold DMs. Start Compounding Calls.</h2>
                 <p>Book a strategy call. We'll review your offer, your niche, and tell you exactly how many calls YouTube can generate for your business.</p>
-                <a href="https://wa.me/919289203205?text=Hi%2C%20I%27d%20like%20to%20book%20a%20strategy%20call%20with%20YouTube%20Funnels." target="_blank" rel="noopener noreferrer" class="cta-btn" style="margin-bottom: 24px;">Book Your Strategy Call</a>
+                <a href="apply.html" class="cta-btn" style="margin-bottom: 24px;">Book Your Strategy Call</a>
                 <p style="font-size: 14px; font-style: italic; margin-bottom: 0;">No pressure. No obligation. Just clarity on whether this is right for you.</p>
             </div>
         </section>
@@ -2965,9 +2482,7 @@
             <div class="container">
                 <div class="footer-grid">
                     <div>
-                        <div class="footer-brand">
-                            <img src="youtubefunnels-logo.png" alt="YouTube Funnels" class="brand-logo-img">
-                        </div>
+                        <div class="footer-brand">FINEST<span class="footer-brand-accent">CLIENTS</span></div>
                         <p class="footer-desc">We build YouTube systems that make money for coaches and consultants.</p>
                     </div>
                     <div class="footer-nav">
@@ -2988,8 +2503,8 @@
                     </div>
                 </div>
                 <div class="footer-bottom">
-                    <p>© <span id="currentYear"></span> YouTube Funnels. All rights reserved.</p>
-                    <p>Built for YouTube-powered growth</p>
+                    <p>© <span id="currentYear"></span> Finest Clients. All rights reserved.</p>
+                    <p>Designed for Excellence</p>
                 </div>
             </div>
         </footer>
@@ -3014,15 +2529,15 @@
             <p>For the purposes of this Privacy Policy:</p>
             <ul>
                 <li><strong>Account</strong> means a unique account created for You to access our Service.</li>
-                <li><strong>Company</strong> refers to <strong>YouTube Funnels</strong>.</li>
+                <li><strong>Company</strong> refers to <strong>Finest Clients</strong>.</li>
                 <li><strong>Country</strong> refers to: <strong>USA</strong></li>
-                <li><strong>Website</strong> refers to <strong>YouTube Funnels</strong>, accessible from <a href="https://finestclients.com/youtube-funnel/">https://finestclients.com/youtube-funnel/</a></li>
+                <li><strong>Website</strong> refers to <strong>Finest Clients</strong>, accessible from <a href="https://finestclients.com/">https://finestclients.com/</a></li>
                 <li><strong>You</strong> means the individual accessing or using the Service.</li>
             </ul>
             <h2>Contact Us</h2>
             <p>If you have any questions about this Privacy Policy, You can contact us:</p>
             <ul>
-                <li> info@youtubefunnels.com</li>
+                <li> mousam@finestclients.com</li>
             </ul>
         </div>
     </div>
@@ -3042,10 +2557,10 @@
             <h3>Definitions</h3>
             <p>For the purposes of these Terms and Conditions:</p>
             <ul>
-                <li><strong>Company</strong> refers to <strong>YouTube Funnels</strong>.</li>
+                <li><strong>Company</strong> refers to <strong>Finest Clients</strong>.</li>
                 <li><strong>Country</strong> refers to: <strong>USA</strong></li>
                 <li><strong>Service</strong> refers to the Website.</li>
-                <li><strong>Website</strong> refers to <strong>YouTube Funnels</strong>, accessible from <a href="https://finestclients.com/youtube-funnel/">https://finestclients.com/youtube-funnel/</a></li>
+                <li><strong>Website</strong> refers to <strong>Finest Clients</strong>, accessible from <a href="https://finestclients.com/">https://finestclients.com/</a></li>
                 <li><strong>You</strong> means the individual accessing or using the Service.</li>
             </ul>
             <h2>Acknowledgment</h2>
@@ -3054,7 +2569,7 @@
             <h2>Contact Us</h2>
             <p>If you have any questions about these Terms and Conditions, You can contact us:</p>
             <ul>
-                <li>By email: info@youtubefunnels.com</li>
+                <li>By email: mousam@finestclients.com</li>
             </ul>
         </div>
     </div>
@@ -3070,7 +2585,7 @@
         <div class="legal-content">
             <div class="refund-highlight">
                 <h2>Our Commitment to Fairness</h2>
-                <p>At YouTube Funnels, our relationships are built on trust, transparency, and mutual success. We believe in clear expectations and accountable partnerships.</p>
+                <p>At Finest Clients, our relationships are built on trust, transparency, and mutual success. We believe in clear expectations and accountable partnerships.</p>
                 <p style="color:var(--gray-400);font-size:18px">Therefore, our refund policy is strictly governed by the terms of our service agreements.</p>
             </div>
             <h3>Service Terms</h3>
@@ -3084,7 +2599,7 @@
             </ul>
             <h3>Contact Us</h3>
             <p>For any questions regarding your contract or to start a discussion about results, please contact us at:</p>
-            <p>info@youtubefunnels.com</p>
+            <p>mousam@finestclients.com</p>
         </div>
     </div>
 
@@ -3156,46 +2671,6 @@
             window.scrollTo({ top: 0, behavior: 'smooth' }) 
         }
 
-        function openWorkModal(src, type, label) {
-            const modal = document.getElementById('workModal');
-            const media = document.getElementById('workModalMedia');
-            media.innerHTML = '';
-
-            if (type === 'video') {
-                const video = document.createElement('video');
-                video.src = src;
-                video.controls = true;
-                video.autoplay = true;
-                video.playsInline = true;
-                video.setAttribute('aria-label', label || 'Case study video');
-                media.appendChild(video);
-            } else {
-                const img = document.createElement('img');
-                img.src = src;
-                img.alt = label || 'Case study image';
-                media.appendChild(img);
-            }
-
-            modal.classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeWorkModal() {
-            const modal = document.getElementById('workModal');
-            const media = document.getElementById('workModalMedia');
-            modal.classList.remove('active');
-            media.innerHTML = '';
-            if (!mobileMenuOpen) {
-                document.body.style.overflow = 'unset';
-            }
-        }
-
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                closeWorkModal();
-            }
-        });
-
         let openFaqIndex = null;
         function toggleFaq(index) { 
             const items = document.querySelectorAll('.faq-item'); 
@@ -3225,25 +2700,6 @@
         }, { threshold: 0.1 });
         
         document.querySelectorAll('.fade-in').forEach(el => { fadeObserver.observe(el) });
-
-        function revealVisibleFadeIns() {
-            document.querySelectorAll('.fade-in:not(.visible)').forEach(el => {
-                const rect = el.getBoundingClientRect();
-                if (rect.top < window.innerHeight * 0.95 && rect.bottom > 0) {
-                    el.classList.add('visible');
-                    fadeObserver.unobserve(el);
-                }
-            });
-        }
-
-        window.addEventListener('load', () => {
-            requestAnimationFrame(revealVisibleFadeIns);
-            setTimeout(revealVisibleFadeIns, 250);
-        });
-
-        window.addEventListener('hashchange', () => {
-            setTimeout(revealVisibleFadeIns, 250);
-        });
         
         function handleProcessScroll() { 
             const c = document.getElementById('processContainer'); 
@@ -3267,522 +2723,4 @@
         window.addEventListener('scroll', handleProcessScroll); 
         handleProcessScroll(); 
 
-        // ============================================
-        // LIQUID ETHER FLUID SIMULATION BACKGROUND
-        // ============================================
-        const initLiquidEther = async () => {
-            const container = document.getElementById('liquid-ether-container');
-            if (!container) return;
-
-            try {
-                // Load Three.js from CDN
-                const THREE = await new Promise((resolve, reject) => {
-                    if (window.THREE) { resolve(window.THREE); return; }
-                    const script = document.createElement('script');
-                    script.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
-                    script.onload = () => resolve(window.THREE);
-                    script.onerror = reject;
-                    document.head.appendChild(script);
-                });
-
-                // === Configuration ===
-                const CONFIG = {
-                    mouseForce: 25,
-                    cursorSize: 120,
-                    isViscous: false,
-                    viscous: 30,
-                    iterationsViscous: 32,
-                    iterationsPoisson: 32,
-                    dt: 0.014,
-                    BFECC: true,
-                    resolution: 0.5,
-                    isBounce: false,
-                    colors: ['#FF0000', '#FF4D4D', '#4b5563'],
-                    autoDemo: true,
-                    autoSpeed: 0.6,
-                    autoIntensity: 2.5,
-                    takeoverDuration: 0.25,
-                    autoResumeDelay: 1000,
-                    autoRampDuration: 0.6
-                };
-
-                // === Palette Texture ===
-                function makePaletteTexture(stops) {
-                    let arr = (Array.isArray(stops) && stops.length > 0) 
-                        ? (stops.length === 1 ? [stops[0], stops[0]] : stops) 
-                        : ['#ffffff', '#ffffff'];
-                    const w = arr.length;
-                    const data = new Uint8Array(w * 4);
-                    for (let i = 0; i < w; i++) {
-                        const c = new THREE.Color(arr[i]);
-                        data[i*4] = Math.round(c.r*255);
-                        data[i*4+1] = Math.round(c.g*255);
-                        data[i*4+2] = Math.round(c.b*255);
-                        data[i*4+3] = 255;
-                    }
-                    const tex = new THREE.DataTexture(data, w, 1, THREE.RGBAFormat);
-                    tex.magFilter = THREE.LinearFilter;
-                    tex.minFilter = THREE.LinearFilter;
-                    tex.wrapS = THREE.ClampToEdgeWrapping;
-                    tex.wrapT = THREE.ClampToEdgeWrapping;
-                    tex.generateMipmaps = false;
-                    tex.needsUpdate = true;
-                    return tex;
-                }
-
-                const paletteTex = makePaletteTexture(CONFIG.colors);
-                const bgVec4 = new THREE.Vector4(0, 0, 0, 0);
-
-                // === Common ===
-                const Common = {
-                    width: 0, height: 0, aspect: 1, pixelRatio: 1,
-                    time: 0, delta: 0, container: null, renderer: null, clock: null,
-                    init(el) {
-                        this.container = el;
-                        this.pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
-                        this.resize();
-                        this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-                        this.renderer.autoClear = false;
-                        this.renderer.setClearColor(new THREE.Color(0x000000), 0);
-                        this.renderer.setPixelRatio(this.pixelRatio);
-                        this.renderer.setSize(this.width, this.height);
-                        const cv = this.renderer.domElement;
-                        cv.style.width = '100%'; cv.style.height = '100%'; cv.style.display = 'block';
-                        this.clock = new THREE.Clock(); this.clock.start();
-                    },
-                    resize() {
-                        if (!this.container) return;
-                        const r = this.container.getBoundingClientRect();
-                        this.width = Math.max(1, Math.floor(r.width));
-                        this.height = Math.max(1, Math.floor(r.height));
-                        this.aspect = this.width / this.height;
-                        if (this.renderer) this.renderer.setSize(this.width, this.height, false);
-                    },
-                    update() {
-                        if (!this.clock) return;
-                        this.delta = this.clock.getDelta();
-                        this.time += this.delta;
-                    }
-                };
-
-                // === Mouse ===
-                const Mouse = {
-                    mouseMoved: false, coords: new THREE.Vector2(), coords_old: new THREE.Vector2(),
-                    diff: new THREE.Vector2(), timer: null, container: null,
-                    isHoverInside: false, hasUserControl: false, isAutoActive: false,
-                    autoIntensity: CONFIG.autoIntensity,
-                    takeoverActive: false, takeoverStartTime: 0, takeoverDuration: CONFIG.takeoverDuration,
-                    takeoverFrom: new THREE.Vector2(), takeoverTo: new THREE.Vector2(),
-                    onInteract: null, _listeners: [],
-                    init(el) {
-                        this.container = el;
-                        const w = window;
-                        const mm = (e) => this._onMouseMove(e);
-                        const ts = (e) => this._onTouchStart(e);
-                        const tmv = (e) => this._onTouchMove(e);
-                        const te = () => { this.isHoverInside = false; };
-                        const ml = () => { this.isHoverInside = false; };
-                        w.addEventListener('mousemove', mm);
-                        w.addEventListener('touchstart', ts, { passive: true });
-                        w.addEventListener('touchmove', tmv, { passive: true });
-                        w.addEventListener('touchend', te);
-                        document.addEventListener('mouseleave', ml);
-                        this._listeners = [
-                            ['mousemove', mm, w], ['touchstart', ts, w], ['touchmove', tmv, w],
-                            ['touchend', te, w], ['mouseleave', ml, document]
-                        ];
-                    },
-                    dispose() {
-                        this._listeners.forEach(([evt, fn, tgt]) => tgt.removeEventListener(evt, fn));
-                        this._listeners = [];
-                    },
-                    _isInside(x, y) {
-                        if (!this.container) return false;
-                        const r = this.container.getBoundingClientRect();
-                        return x >= r.left && x <= r.right && y >= r.top && y <= r.bottom;
-                    },
-                    _setCoords(x, y) {
-                        if (!this.container) return;
-                        if (this.timer) clearTimeout(this.timer);
-                        const r = this.container.getBoundingClientRect();
-                        if (r.width === 0 || r.height === 0) return;
-                        this.coords.set(((x - r.left)/r.width)*2-1, -(((y - r.top)/r.height)*2-1));
-                        this.mouseMoved = true;
-                        this.timer = setTimeout(() => { this.mouseMoved = false; }, 100);
-                    },
-                    _onMouseMove(e) {
-                        this.isHoverInside = this._isInside(e.clientX, e.clientY);
-                        if (!this.isHoverInside) return;
-                        if (this.onInteract) this.onInteract();
-                        if (this.isAutoActive && !this.hasUserControl && !this.takeoverActive) {
-                            if (!this.container) return;
-                            const r = this.container.getBoundingClientRect();
-                            const nx = (e.clientX - r.left)/r.width, ny = (e.clientY - r.top)/r.height;
-                            this.takeoverFrom.copy(this.coords);
-                            this.takeoverTo.set(nx*2-1, -(ny*2-1));
-                            this.takeoverStartTime = performance.now();
-                            this.takeoverActive = true;
-                            this.hasUserControl = true;
-                            this.isAutoActive = false;
-                            return;
-                        }
-                        this._setCoords(e.clientX, e.clientY);
-                        this.hasUserControl = true;
-                    },
-                    _onTouchStart(e) {
-                        if (e.touches.length !== 1) return;
-                        const t = e.touches[0];
-                        this.isHoverInside = this._isInside(t.clientX, t.clientY);
-                        if (!this.isHoverInside) return;
-                        if (this.onInteract) this.onInteract();
-                        this._setCoords(t.clientX, t.clientY);
-                        this.hasUserControl = true;
-                    },
-                    _onTouchMove(e) {
-                        if (e.touches.length !== 1) return;
-                        const t = e.touches[0];
-                        this.isHoverInside = this._isInside(t.clientX, t.clientY);
-                        if (!this.isHoverInside) return;
-                        if (this.onInteract) this.onInteract();
-                        this._setCoords(t.clientX, t.clientY);
-                    },
-                    update() {
-                        if (this.takeoverActive) {
-                            const t = (performance.now() - this.takeoverStartTime)/(this.takeoverDuration*1000);
-                            if (t >= 1) {
-                                this.takeoverActive = false;
-                                this.coords.copy(this.takeoverTo);
-                                this.coords_old.copy(this.coords);
-                                this.diff.set(0,0);
-                            } else {
-                                const k = t*t*(3-2*t);
-                                this.coords.copy(this.takeoverFrom).lerp(this.takeoverTo, k);
-                            }
-                        }
-                        this.diff.subVectors(this.coords, this.coords_old);
-                        this.coords_old.copy(this.coords);
-                        if (this.coords_old.x === 0 && this.coords_old.y === 0) this.diff.set(0,0);
-                        if (this.isAutoActive && !this.takeoverActive) this.diff.multiplyScalar(this.autoIntensity);
-                    }
-                };
-
-                // === Shaders ===
-                const face_vert = `
-                    attribute vec3 position; uniform vec2 px; uniform vec2 boundarySpace; varying vec2 uv; precision highp float;
-                    void main(){ vec3 pos=position; vec2 scale=1.0-boundarySpace*2.0; pos.xy=pos.xy*scale; uv=vec2(0.5)+(pos.xy)*0.5; gl_Position=vec4(pos,1.0); }`;
-                const line_vert = `
-                    attribute vec3 position; uniform vec2 px; precision highp float; varying vec2 uv;
-                    void main(){ vec3 pos=position; uv=0.5+pos.xy*0.5; vec2 n=sign(pos.xy); pos.xy=abs(pos.xy)-px*1.0; pos.xy*=n; gl_Position=vec4(pos,1.0); }`;
-                const mouse_vert = `
-                    precision highp float; attribute vec3 position; attribute vec2 uv; uniform vec2 center; uniform vec2 scale; uniform vec2 px; varying vec2 vUv;
-                    void main(){ vec2 pos=position.xy*scale*2.0*px+center; vUv=uv; gl_Position=vec4(pos,0.0,1.0); }`;
-                const advection_frag = `
-                    precision highp float; uniform sampler2D velocity; uniform float dt; uniform bool isBFECC; uniform vec2 fboSize; uniform vec2 px; varying vec2 uv;
-                    void main(){ vec2 ratio=max(fboSize.x,fboSize.y)/fboSize;
-                    if(!isBFECC){ vec2 vel=texture2D(velocity,uv).xy; vec2 uv2=uv-vel*dt*ratio; gl_FragColor=vec4(texture2D(velocity,uv2).xy,0.0,0.0); }
-                    else{ vec2 sn=uv; vec2 vo=texture2D(velocity,uv).xy; vec2 so=sn-vo*dt*ratio; vec2 vn1=texture2D(velocity,so).xy; vec2 sn2=so+vn1*dt*ratio;
-                    vec2 err=sn2-sn; vec2 sn3=sn-err/2.0; vec2 v2=texture2D(velocity,sn3).xy; vec2 so2=sn3-v2*dt*ratio; gl_FragColor=vec4(texture2D(velocity,so2).xy,0.0,0.0); } }`;
-                const color_frag = `
-                    precision highp float; uniform sampler2D velocity; uniform sampler2D palette; uniform vec4 bgColor; varying vec2 uv;
-                    void main(){ vec2 vel=texture2D(velocity,uv).xy; float lenv=clamp(length(vel),0.0,1.0); vec3 c=texture2D(palette,vec2(lenv,0.5)).rgb;
-                    vec3 outRGB=mix(bgColor.rgb,c,lenv); float outA=mix(bgColor.a,1.0,lenv); gl_FragColor=vec4(outRGB,outA); }`;
-                const divergence_frag = `
-                    precision highp float; uniform sampler2D velocity; uniform float dt; uniform vec2 px; varying vec2 uv;
-                    void main(){ float x0=texture2D(velocity,uv-vec2(px.x,0.0)).x; float x1=texture2D(velocity,uv+vec2(px.x,0.0)).x;
-                    float y0=texture2D(velocity,uv-vec2(0.0,px.y)).y; float y1=texture2D(velocity,uv+vec2(0.0,px.y)).y; gl_FragColor=vec4((x1-x0+y1-y0)/2.0/dt); }`;
-                const externalForce_frag = `
-                    precision highp float; uniform vec2 force; uniform vec2 center; uniform vec2 scale; uniform vec2 px; varying vec2 vUv;
-                    void main(){ vec2 circle=(vUv-0.5)*2.0; float d=1.0-min(length(circle),1.0); d*=d; gl_FragColor=vec4(force*d,0.0,1.0); }`;
-                const poisson_frag = `
-                    precision highp float; uniform sampler2D pressure; uniform sampler2D divergence; uniform vec2 px; varying vec2 uv;
-                    void main(){ float p0=texture2D(pressure,uv+vec2(px.x*2.0,0.0)).r; float p1=texture2D(pressure,uv-vec2(px.x*2.0,0.0)).r;
-                    float p2=texture2D(pressure,uv+vec2(0.0,px.y*2.0)).r; float p3=texture2D(pressure,uv-vec2(0.0,px.y*2.0)).r;
-                    float div=texture2D(divergence,uv).r; gl_FragColor=vec4((p0+p1+p2+p3)/4.0-div); }`;
-                const pressure_frag = `
-                    precision highp float; uniform sampler2D pressure; uniform sampler2D velocity; uniform vec2 px; uniform float dt; varying vec2 uv;
-                    void main(){ float p0=texture2D(pressure,uv+vec2(px.x,0.0)).r; float p1=texture2D(pressure,uv-vec2(px.x,0.0)).r;
-                    float p2=texture2D(pressure,uv+vec2(0.0,px.y)).r; float p3=texture2D(pressure,uv-vec2(0.0,px.y)).r;
-                    vec2 v=texture2D(velocity,uv).xy; vec2 gradP=vec2(p0-p1,p2-p3)*0.5; v=v-gradP*dt; gl_FragColor=vec4(v,0.0,1.0); }`;
-                const viscous_frag = `
-                    precision highp float; uniform sampler2D velocity; uniform sampler2D velocity_new; uniform float v; uniform vec2 px; uniform float dt; varying vec2 uv;
-                    void main(){ vec2 old=texture2D(velocity,uv).xy; vec2 n0=texture2D(velocity_new,uv+vec2(px.x*2.0,0.0)).xy; vec2 n1=texture2D(velocity_new,uv-vec2(px.x*2.0,0.0)).xy;
-                    vec2 n2=texture2D(velocity_new,uv+vec2(0.0,px.y*2.0)).xy; vec2 n3=texture2D(velocity_new,uv-vec2(0.0,px.y*2.0)).xy;
-                    vec2 nv=4.0*old+v*dt*(n0+n1+n2+n3); nv/=4.0*(1.0+v*dt); gl_FragColor=vec4(nv,0.0,0.0); }`;
-
-                // === ShaderPass ===
-                class ShaderPass {
-                    constructor(props) {
-                        this.props = props||{}; this.uniforms = (this.props.material||{}).uniforms;
-                        this.scene = null; this.camera = null; this.material = null; this.geometry = null; this.plane = null;
-                    }
-                    init() {
-                        this.scene = new THREE.Scene(); this.camera = new THREE.Camera();
-                        if (this.uniforms) {
-                            this.material = new THREE.RawShaderMaterial(this.props.material);
-                            this.geometry = new THREE.PlaneGeometry(2,2);
-                            this.plane = new THREE.Mesh(this.geometry, this.material);
-                            this.scene.add(this.plane);
-                        }
-                    }
-                    update() {
-                        if (!Common.renderer||!this.scene||!this.camera) return;
-                        Common.renderer.setRenderTarget(this.props.output||null);
-                        Common.renderer.render(this.scene, this.camera);
-                        Common.renderer.setRenderTarget(null);
-                    }
-                }
-
-                // === Advection ===
-                class Advection extends ShaderPass {
-                    constructor(sp) {
-                        super({ material:{ vertexShader:face_vert, fragmentShader:advection_frag,
-                            uniforms:{ boundarySpace:{value:sp.cellScale}, px:{value:sp.cellScale}, fboSize:{value:sp.fboSize},
-                            velocity:{value:sp.src.texture}, dt:{value:sp.dt}, isBFECC:{value:true} }}, output:sp.dst });
-                        this.init();
-                        // boundary
-                        const bg = new THREE.BufferGeometry();
-                        bg.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-1,-1,0,-1,1,0,-1,1,0,1,1,0,1,1,0,1,-1,0,1,-1,0,-1,-1,0]),3));
-                        this.line = new THREE.LineSegments(bg, new THREE.RawShaderMaterial({ vertexShader:line_vert, fragmentShader:advection_frag, uniforms:this.uniforms }));
-                        this.scene.add(this.line);
-                    }
-                    update(a) {
-                        if (!this.uniforms) return;
-                        this.uniforms.dt.value = a.dt; this.line.visible = a.isBounce; this.uniforms.isBFECC.value = a.BFECC;
-                        super.update();
-                    }
-                }
-
-                // === ExternalForce ===
-                class ExternalForce extends ShaderPass {
-                    constructor(sp) {
-                        super({ output:sp.dst });
-                        this.init();
-                        const mg = new THREE.PlaneGeometry(1,1);
-                        const mm = new THREE.RawShaderMaterial({ vertexShader:mouse_vert, fragmentShader:externalForce_frag,
-                            blending:THREE.AdditiveBlending, depthWrite:false,
-                            uniforms:{ px:{value:sp.cellScale}, force:{value:new THREE.Vector2(0,0)}, center:{value:new THREE.Vector2(0,0)}, scale:{value:new THREE.Vector2(sp.cursor_size,sp.cursor_size)} }});
-                        this.mouse = new THREE.Mesh(mg, mm);
-                        this.scene.add(this.mouse);
-                    }
-                    update(a) {
-                        const u = this.mouse.material.uniforms;
-                        u.force.value.set((Mouse.diff.x/2)*a.mouse_force, (Mouse.diff.y/2)*a.mouse_force);
-                        u.center.value.set(Mouse.coords.x, Mouse.coords.y);
-                        u.scale.value.set(a.cursor_size, a.cursor_size);
-                        super.update();
-                    }
-                }
-
-                // === Viscous ===
-                class Viscous extends ShaderPass {
-                    constructor(sp) {
-                        super({ material:{ vertexShader:face_vert, fragmentShader:viscous_frag,
-                            uniforms:{ boundarySpace:{value:sp.boundarySpace}, velocity:{value:sp.src.texture}, velocity_new:{value:sp.dst_.texture},
-                            v:{value:sp.viscous}, px:{value:sp.cellScale}, dt:{value:sp.dt} }},
-                            output:sp.dst, output0:sp.dst_, output1:sp.dst });
-                        this.init();
-                    }
-                    update(a) {
-                        for (let i=0; i<a.iterations; i++) {
-                            const fi=i%2===0?this.props.output0:this.props.output1;
-                            const fo=i%2===0?this.props.output1:this.props.output0;
-                            this.uniforms.velocity_new.value=fi.texture; this.props.output=fo; this.uniforms.dt.value=a.dt; super.update();
-                        }
-                        return a.iterations%2===0?this.props.output0:this.props.output1;
-                    }
-                }
-
-                // === Divergence ===
-                class Divergence extends ShaderPass {
-                    constructor(sp) {
-                        super({ material:{ vertexShader:face_vert, fragmentShader:divergence_frag,
-                            uniforms:{ boundarySpace:{value:sp.boundarySpace}, velocity:{value:sp.src.texture}, px:{value:sp.cellScale}, dt:{value:sp.dt} }}, output:sp.dst });
-                        this.init();
-                    }
-                    update(a) { if (this.uniforms) this.uniforms.velocity.value=a.vel.texture; super.update(); }
-                }
-
-                // === Poisson ===
-                class Poisson extends ShaderPass {
-                    constructor(sp) {
-                        super({ material:{ vertexShader:face_vert, fragmentShader:poisson_frag,
-                            uniforms:{ boundarySpace:{value:sp.boundarySpace}, pressure:{value:sp.dst_.texture}, divergence:{value:sp.src.texture}, px:{value:sp.cellScale} }},
-                            output:sp.dst, output0:sp.dst_, output1:sp.dst });
-                        this.init();
-                    }
-                    update(a) {
-                        for (let i=0; i<a.iterations; i++) {
-                            const pi=i%2===0?this.props.output0:this.props.output1;
-                            const po=i%2===0?this.props.output1:this.props.output0;
-                            this.uniforms.pressure.value=pi.texture; this.props.output=po; super.update();
-                        }
-                        return a.iterations%2===0?this.props.output0:this.props.output1;
-                    }
-                }
-
-                // === Pressure ===
-                class Pressure extends ShaderPass {
-                    constructor(sp) {
-                        super({ material:{ vertexShader:face_vert, fragmentShader:pressure_frag,
-                            uniforms:{ boundarySpace:{value:sp.boundarySpace}, pressure:{value:sp.src_p.texture}, velocity:{value:sp.src_v.texture}, px:{value:sp.cellScale}, dt:{value:sp.dt} }}, output:sp.dst });
-                        this.init();
-                    }
-                    update(a) { this.uniforms.velocity.value=a.vel.texture; this.uniforms.pressure.value=a.pressure.texture; super.update(); }
-                }
-
-                // === Simulation ===
-                class Simulation {
-                    constructor() {
-                        this.options = {
-                            iterations_poisson: CONFIG.iterationsPoisson, iterations_viscous: CONFIG.iterationsViscous,
-                            mouse_force: CONFIG.mouseForce, resolution: CONFIG.resolution, cursor_size: CONFIG.cursorSize,
-                            viscous: CONFIG.viscous, isBounce: CONFIG.isBounce, dt: CONFIG.dt, isViscous: CONFIG.isViscous, BFECC: CONFIG.BFECC
-                        };
-                        this.fbos = {}; this.fboSize = new THREE.Vector2(); this.cellScale = new THREE.Vector2(); this.boundarySpace = new THREE.Vector2();
-                        this.calcSize(); this.createFBOs(); this.createPasses();
-                    }
-                    getFloatType() { return /(iPad|iPhone|iPod)/i.test(navigator.userAgent) ? THREE.HalfFloatType : THREE.FloatType; }
-                    calcSize() {
-                        const w = Math.max(1, Math.round(this.options.resolution * Common.width));
-                        const h = Math.max(1, Math.round(this.options.resolution * Common.height));
-                        this.cellScale.set(1/w, 1/h); this.fboSize.set(w, h);
-                    }
-                    createFBOs() {
-                        const type = this.getFloatType();
-                        const opts = { type, depthBuffer:false, stencilBuffer:false, minFilter:THREE.LinearFilter, magFilter:THREE.LinearFilter, wrapS:THREE.ClampToEdgeWrapping, wrapT:THREE.ClampToEdgeWrapping };
-                        ['vel_0','vel_1','vel_viscous0','vel_viscous1','div','pressure_0','pressure_1'].forEach(k => {
-                            this.fbos[k] = new THREE.WebGLRenderTarget(this.fboSize.x, this.fboSize.y, opts);
-                        });
-                    }
-                    createPasses() {
-                        const o = this.options, f = this.fbos, cs = this.cellScale, bs = this.boundarySpace, fs = this.fboSize;
-                        this.advection = new Advection({ cellScale:cs, fboSize:fs, dt:o.dt, src:f.vel_0, dst:f.vel_1 });
-                        this.externalForce = new ExternalForce({ cellScale:cs, cursor_size:o.cursor_size, dst:f.vel_1 });
-                        this.viscous = new Viscous({ cellScale:cs, boundarySpace:bs, viscous:o.viscous, src:f.vel_1, dst:f.vel_viscous1, dst_:f.vel_viscous0, dt:o.dt });
-                        this.divergence = new Divergence({ cellScale:cs, boundarySpace:bs, src:f.vel_viscous0, dst:f.div, dt:o.dt });
-                        this.poisson = new Poisson({ cellScale:cs, boundarySpace:bs, src:f.div, dst:f.pressure_1, dst_:f.pressure_0 });
-                        this.pressure = new Pressure({ cellScale:cs, boundarySpace:bs, src_p:f.pressure_0, src_v:f.vel_viscous0, dst:f.vel_0, dt:o.dt });
-                    }
-                    resize() { this.calcSize(); Object.values(this.fbos).forEach(f => f.setSize(this.fboSize.x, this.fboSize.y)); }
-                    update() {
-                        const o = this.options;
-                        this.boundarySpace.copy(o.isBounce ? new THREE.Vector2(0,0) : this.cellScale);
-                        this.advection.update({ dt:o.dt, isBounce:o.isBounce, BFECC:o.BFECC });
-                        this.externalForce.update({ cursor_size:o.cursor_size, mouse_force:o.mouse_force, cellScale:this.cellScale });
-                        let vel = this.fbos.vel_1;
-                        if (o.isViscous) vel = this.viscous.update({ iterations:o.iterations_viscous, dt:o.dt });
-                        this.divergence.update({ vel });
-                        const pressure = this.poisson.update({ iterations:o.iterations_poisson });
-                        this.pressure.update({ vel, pressure });
-                    }
-                }
-
-                // === Output ===
-                class Output {
-                    constructor() {
-                        this.simulation = new Simulation();
-                        this.scene = new THREE.Scene(); this.camera = new THREE.Camera();
-                        this.output = new THREE.Mesh(new THREE.PlaneGeometry(2,2), new THREE.RawShaderMaterial({
-                            vertexShader:face_vert, fragmentShader:color_frag, transparent:true, depthWrite:false,
-                            uniforms:{ velocity:{value:this.simulation.fbos.vel_0.texture}, boundarySpace:{value:new THREE.Vector2()}, palette:{value:paletteTex}, bgColor:{value:bgVec4} }
-                        }));
-                        this.scene.add(this.output);
-                    }
-                    resize() { this.simulation.resize(); }
-                    render() { if (Common.renderer) { Common.renderer.setRenderTarget(null); Common.renderer.render(this.scene, this.camera); } }
-                    update() { this.simulation.update(); this.render(); }
-                }
-
-                // === AutoDriver ===
-                class AutoDriver {
-                    constructor(mouse, manager, opts) {
-                        this.mouse = mouse; this.manager = manager;
-                        this.enabled = opts.enabled; this.speed = opts.speed;
-                        this.resumeDelay = opts.resumeDelay || 3000;
-                        this.rampDurationMs = (opts.rampDuration || 0) * 1000;
-                        this.active = false; this.current = new THREE.Vector2(0,0);
-                        this.target = new THREE.Vector2(); this.lastTime = performance.now();
-                        this.activationTime = 0; this.margin = 0.2; this._tmpDir = new THREE.Vector2();
-                        this.pickNewTarget();
-                    }
-                    pickNewTarget() { this.target.set((Math.random()*2-1)*(1-this.margin), (Math.random()*2-1)*(1-this.margin)); }
-                    forceStop() { this.active = false; this.mouse.isAutoActive = false; }
-                    update() {
-                        if (!this.enabled) return;
-                        const now = performance.now();
-                        const idle = now - this.manager.lastUserInteraction;
-                        if (idle < this.resumeDelay || this.mouse.isHoverInside) { if (this.active) this.forceStop(); return; }
-                        if (!this.active) { this.active = true; this.current.copy(this.mouse.coords); this.lastTime = now; this.activationTime = now; }
-                        this.mouse.isAutoActive = true;
-                        let dtSec = (now - this.lastTime)/1000; this.lastTime = now;
-                        if (dtSec > 0.2) dtSec = 0.016;
-                        const dir = this._tmpDir.subVectors(this.target, this.current);
-                        const dist = dir.length();
-                        if (dist < 0.01) { this.pickNewTarget(); return; }
-                        dir.normalize();
-                        let ramp = 1;
-                        if (this.rampDurationMs > 0) { const t = Math.min(1, (now-this.activationTime)/this.rampDurationMs); ramp = t*t*(3-2*t); }
-                        const move = Math.min(this.speed * dtSec * ramp, dist);
-                        this.current.addScaledVector(dir, move);
-                        this.mouse.coords.set(this.current.x, this.current.y);
-                        this.mouse.mouseMoved = true;
-                    }
-                }
-
-                // === Manager ===
-                Common.init(container);
-                Mouse.init(container);
-                container.prepend(Common.renderer.domElement);
-
-                const output = new Output();
-                let lastUserInteraction = performance.now();
-                const manager = { lastUserInteraction };
-
-                Mouse.onInteract = () => {
-                    manager.lastUserInteraction = performance.now();
-                    if (autoDriver) autoDriver.forceStop();
-                };
-
-                const autoDriver = new AutoDriver(Mouse, manager, {
-                    enabled: CONFIG.autoDemo, speed: CONFIG.autoSpeed,
-                    resumeDelay: CONFIG.autoResumeDelay, rampDuration: CONFIG.autoRampDuration
-                });
-
-                let running = false, rafId = null;
-                function loop() {
-                    if (!running) return;
-                    autoDriver.update(); Mouse.update(); Common.update(); output.update();
-                    rafId = requestAnimationFrame(loop);
-                }
-                function start() { if (!running) { running = true; loop(); } }
-                function pause() { running = false; if (rafId) cancelAnimationFrame(rafId); rafId = null; }
-
-                start();
-
-                // Visibility
-                const visObs = new IntersectionObserver(entries => {
-                    const vis = entries[0].isIntersecting;
-                    vis && !document.hidden ? start() : pause();
-                }, { threshold: 0.1 });
-                visObs.observe(container);
-
-                document.addEventListener('visibilitychange', () => {
-                    document.hidden ? pause() : start();
-                });
-
-                // Resize
-                let resizeRaf = null;
-                const resObs = new ResizeObserver(() => {
-                    if (resizeRaf) cancelAnimationFrame(resizeRaf);
-                    resizeRaf = requestAnimationFrame(() => { Common.resize(); output.resize(); });
-                });
-                resObs.observe(container);
-
-            } catch (err) {
-                console.warn('LiquidEther init failed:', err);
-            }
-        };
-        initLiquidEther();
-    </script>
-</body>
-</html>
+</script></body></html>

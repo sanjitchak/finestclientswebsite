@@ -1908,6 +1908,33 @@ mark.platform-ink {
 }
 @media (forced-colors:active) {mark.platform-ink {background:Highlight;color:HighlightText;-webkit-text-fill-color:currentColor}}
 </style>
+<style>
+.fc-show{max-width:1248px;margin:auto;padding:72px 24px;border-top:1px solid #ffffff1c;text-align:center;scroll-margin-top:80px}
+.fc-show .section-title{max-width:880px;margin:0 auto 40px;text-wrap:balance}
+.fc-show .section-title:before{content:"";display:block;width:48px;height:3px;background:#d4af37;margin:0 auto 20px}
+.fc-results,.fc-stories,.fc-work{display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.fc-results{max-width:1000px;margin:auto;justify-items:center;gap:12px}
+.fc-results img{width:100%;aspect-ratio:1;object-fit:contain}
+.fc-stories{grid-template-columns:repeat(2,minmax(0,1fr));text-align:left}
+.fc-stories figure{padding:32px;border-radius:16px;background:#17181b;border:1px solid #ffffff1a}
+.fc-stories figcaption{display:flex;gap:16px;align-items:center;color:#bfc0c5;font-size:14px;line-height:1.5}
+.fc-stories strong{display:block;font-size:20px;color:#fff;font-weight:600}
+.fc-stories img{width:68px;height:68px;border:1px solid #d4af37;border-radius:50%;object-fit:cover}
+.fc-stories blockquote{font-size:clamp(18px,1.6vw,22px);color:#f3f3f3;line-height:1.55;margin-top:24px}
+.fc-work{gap:12px}
+.fc-work a,.fc-work video,.fc-work img{display:block;width:100%;min-width:0;aspect-ratio:16/9;background:#050505;border-radius:8px;object-fit:contain}
+.fc-work a:hover{outline:2px solid #d4af37}
+.fc-work video:last-child{grid-column:3;grid-row:1/4;aspect-ratio:9/16;align-self:center}
+.fc-brands{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.fc-brands img{width:calc((100% - 48px)/5);aspect-ratio:2;object-fit:contain;padding:12px;background:#fafafa;border-radius:8px}
+@media(max-width:780px){
+.fc-show{padding:48px 16px}.fc-show .section-title{margin-bottom:28px}
+.fc-stories,.fc-work{grid-template-columns:1fr}.fc-stories figure{padding:20px}
+.fc-work video:last-child{grid-column:auto;grid-row:auto;max-width:320px;justify-self:center}
+.fc-results{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.fc-brands{gap:8px}.fc-brands img{width:calc((100% - 16px)/3);padding:6px;aspect-ratio:1.55}
+}
+</style>
 </head>
 
 <body>
@@ -2046,6 +2073,71 @@ mark.platform-ink {
                     </a>
                 </li>
             </ul>
+        </section>
+
+
+        <section class="fc-show" id="client-results" aria-labelledby="client-results-title">
+          <h2 class="section-title" id="client-results-title">Check Out These Results From Our Clients</h2>
+          <div class="fc-results">
+            <img loading="lazy" decoding="async" src="showcase/hungryfam.avif" alt="Hungry Fam result card">
+            <img loading="lazy" decoding="async" src="showcase/emma.avif" alt="Emma Ding result card">
+            <img loading="lazy" decoding="async" src="showcase/Arun.avif" alt="Arun Sharma result card">
+            <img loading="lazy" decoding="async" src="showcase/vinit.avif" alt="Vinit Kapoor result card">
+            <img loading="lazy" decoding="async" src="showcase/rahil.avif" alt="Rahil Zafar result card">
+            <img loading="lazy" decoding="async" src="showcase/madchem.avif" alt="MadChem Classes result card">
+          </div>
+        </section>
+
+        <section class="fc-show" id="client-stories" aria-labelledby="client-stories-title">
+          <h2 class="section-title" id="client-stories-title">What Clients Say After The System Starts Working</h2>
+          <div class="fc-stories">
+            <figure>
+              <figcaption><img loading="lazy" decoding="async" src="showcase/hungryphoto.avif" alt=""><div><strong>Hungry FAM</strong>Content Creator · 9.06M subscribers</div></figcaption>
+              <blockquote>“Joining forces with Finest Edit was the best decision for our YouTube channel. With their expertise, we hit two million subscribers faster than we ever imagined.”</blockquote>
+            </figure>
+            <figure>
+              <figcaption><img loading="lazy" decoding="async" src="showcase/gautamphoto.avif" alt=""><div><strong>Gautam Sharma</strong>Creative Director · Gerbil Films</div></figcaption>
+              <blockquote>“The video editing services provided by FinestEdit were outstanding. They were always on time, never delayed any project, happy to be their customer.”</blockquote>
+            </figure>
+          </div>
+        </section>
+
+        <section class="fc-show" id="known-work" aria-labelledby="known-work-title">
+          <h2 class="section-title" id="known-work-title">Our Known Work</h2>
+          <div class="fc-work">
+            <a href="showcase/chandra.avif" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="showcase/chandra.avif" alt="Chandra Prakash detergent campaign"></a>
+            <a href="showcase/anoop.avif" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="showcase/anoop.avif" alt="Healthey Garden product range"></a>
+            <a href="showcase/chandraprakash.avif" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="showcase/chandraprakash.avif" alt="Chandra Prakash laundry campaign"></a>
+            <a href="showcase/premium.avif" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="showcase/premium.avif" alt="Premium tea campaign"></a>
+            <video aria-label="Campaign video 2" controls playsinline preload="metadata" src="showcase/home2.mp4#t=0.5"></video>
+            <video aria-label="Campaign video 3" controls playsinline preload="metadata" src="showcase/home3.mp4#t=0.5"></video>
+            <video aria-label="Campaign video 1" controls playsinline preload="metadata" src="showcase/home1.mp4#t=0.5"></video>
+          </div>
+        </section>
+
+        <section class="fc-show" id="past-clients" aria-labelledby="past-clients-title">
+          <h2 class="section-title" id="past-clients-title">Our Past Happy Clients</h2>
+          <div class="fc-brands">
+            <img loading="lazy" decoding="async" src="showcase/1.png" alt="Client logo 1">
+            <img loading="lazy" decoding="async" src="showcase/2.png" alt="Healthey Garden">
+            <img loading="lazy" decoding="async" src="showcase/3.png" alt="Inland Waterways Authority of India">
+            <img loading="lazy" decoding="async" src="showcase/4.png" alt="Kidaal">
+            <img loading="lazy" decoding="async" src="showcase/5.png" alt="UV Media">
+            <img loading="lazy" decoding="async" src="showcase/6.png" alt="Dhanwantri">
+            <img loading="lazy" decoding="async" src="showcase/7.png" alt="MMA Fight Club">
+            <img loading="lazy" decoding="async" src="showcase/8.png" alt="NewsReels">
+            <img loading="lazy" decoding="async" src="showcase/9.png" alt="Ashok">
+            <img loading="lazy" decoding="async" src="showcase/10.png" alt="Chandra Prakash">
+            <img loading="lazy" decoding="async" src="showcase/11.png" alt="Totlay">
+            <img loading="lazy" decoding="async" src="showcase/12.png" alt="Pramod">
+            <img loading="lazy" decoding="async" src="showcase/13.png" alt="Samudra">
+            <img loading="lazy" decoding="async" src="showcase/14.png" alt="Munshi Panna Spices">
+            <img loading="lazy" decoding="async" src="showcase/15.png" alt="Triftel">
+            <img loading="lazy" decoding="async" src="showcase/16.png" alt="SE">
+            <img loading="lazy" decoding="async" src="showcase/17.png" alt="Client logo 17">
+            <img loading="lazy" decoding="async" src="showcase/18.png" alt="Orizone">
+            <img loading="lazy" decoding="async" src="showcase/19.png" alt="DNEG">
+          </div>
         </section>
 
         <!-- WHO IS THIS FOR -->
